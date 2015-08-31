@@ -1,1 +1,3 @@
-Welcome to the wiki-Paint wiki!
+# Grupo 1 - Paint
+
+## Integrantes
