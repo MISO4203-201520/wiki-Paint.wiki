@@ -3,8 +3,13 @@
 ![](https://dl.dropboxusercontent.com/u/37766465/Diagrama%20de%20casos%20de%20uso.png)
 Figura 1. Diagrama de Casos de Uso 
 
+Este diagrama nos muestra los diferentes casos de uso identificados para el sistema con los cuales interactúan los diferentes actores del sistema (Artista, Cliente y Administrador). Se puede apreciar que dichos actores además de tener diferentes casos de uso asociados, tienen en común el registro de usuario, inicio y la finalización de sesión.
+
 ![](https://dl.dropboxusercontent.com/u/37766465/Diagrama%20de%20Componentes.png)
 Figura 2. Diagrama de Componentes
+
+La aplicación se compone de 3 componentes de software como se puede apreciar en el diagrama, un componente web (HTML, Js) que se encarga de la presentación, un componente logic (JavaEE, JPA) que se encarga de la lógica de negocio y persistencia y finalmente un componente de Base de datos donde se va a persistir la información resultado del negocio.
+
 # Vista de Despliegue
 
 ![](https://dl.dropboxusercontent.com/u/37766465/diagramaDespliegue.png)
