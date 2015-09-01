@@ -12,4 +12,6 @@ Figura 3. Diagrama de Despliegue
 # Vista de Desarrollo
 
 ![](https://dl.dropboxusercontent.com/u/37766465/Diagrama%20de%20paquetes.png)
-Figuara 4. Diagrama de Paquetes
+Figura 4. Diagrama de Paquetes
+
+En este diagrama puede verse
