@@ -40,7 +40,7 @@ En este orden de ideas, para el cumplimiento de los objetivos del Ciclo 1 del pr
 
 |Objetivo Individual|Medida|Viviana Salcedo|Mauricio Amaya|Sergio Bustos|Mario Lancheros|Alejandro Perez|Felipe Mendivelso|
 |---|---|---|---|---|---|---|---|---|
-|1|Medida 1| En espera| En espera| En espera| En espera| En espera| En espera|
+|1|número de resultados analizados/<br /> número de resultados totales| 100%| 100%| 100%| 100%| 100%| 100%|
 |2|Medida 2| | | | | | |
 |3|Medida 3| | | | | | |
 |4|Medida 4| | | | | | |
