@@ -35,8 +35,8 @@ En este orden de ideas, para el cumplimiento de los objetivos del Ciclo 1 del pr
 |1|(# integrantes que aceptan los req./<br />Total # int.)*100|100%|Completado|
 |1|(# integrantes que tienen  el ambiente listo/<br />Total # int.)*100|100%|Completado|
 |1|(# total req. desarrollados/<br />Total # req.)*100|0%|Completado|
-|2|(# integrantes que tienen  el ambiente listo/<br />Total # int.)*100|100%|Completado|
-|3|(# total req. desarrollados/<br />Total # req.)*100|0%|En espera|
+|2|(# integrantes que aceptar la mitigación/<br />Total # int.)*100|100%|Completado|
+|3|(# integantes que aceptan el cronograma/<br />Total # int.)*100|0%|En espera|
 
 |Objetivo Individual|Medida|Viviana Salcedo|Mauricio Amaya|Sergio Bustos|Mario Lancheros|Alejandro Perez|Felipe Mendivelso|
 |---|---|---|---|---|---|---|---|---|
