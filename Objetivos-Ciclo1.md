@@ -40,6 +40,7 @@ En este orden de ideas, para el cumplimiento de los objetivos del Ciclo 1 del pr
 
 |Objetivo Individual|Medida|Viviana Salcedo|Mauricio Amaya|Sergio Bustos|Mario Lancheros|Alejandro Perez|Felipe Mendivelso|
 |---|---|---|---|---|---|---|---|---|
+|1| % de acpetación de las reglas de funcionamiento del grupo  | 100%| 100%| 100%| 100%| 100%| 100%|
 |2|Número de resultados analizados/<br /> número de resultados totales| 90%| 90%| 90%| 90%| 90%| 90%|
 |2|Número de elementos de arquitectura analizados /<br />  número de elementos de arquitecta totales| 100%| 100%| 100%| 100%| 100%| 100%|
 |2|Número de tecnologías analizadas /<br /> Número de tecnologías del proyecto| 100%| 100%| 100%| 100%| 100%| 100%|
