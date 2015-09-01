@@ -1,3 +1,23 @@
 Tarea | Integrante | Tiempo estimado (hrs) | Tiempo Real (hrs)
 :-- | :--: | :--: | :--: | --:
 Leer el enunciado del proyecto | TODOS | 20 min | 30 min
+Entender el proyecto y realizar preguntas del enunciado | TODOS | 20 min | 30 min
+Identificar los requerimientos | TODOS | 45 min | 45 min
+Crear Documento compartido para Lista de requerimientos  | Viviana | 5 min | 5 min
+Descargar Netbeans | TODOS | 30 min | 30 min
+Clonar el repositorio | TODOS | 15 min | 15 min
+Solucionar conflictos | TODOS | 45 min | 45 min
+Correr el proyecto y navegar sobre este | TODOS | 45 min | 45 min
+Crear Repositorio de wiki | Luis Felipe | 30 min | 30 min
+Adicionar apuntes a wiki segúnreunión | TODOS | 20 min | 60 min
+Insepeccionar código | TODOS | 60 min |60 min
+Hacer la vista funcional - Casos de uso | Mario y Alejandro | 30 min | 30 min
+Hacer la vista funcional - Diagrama de componentes | Mario y Alejandro| 30 min | 30 min
+Hacer la vista de despliegue- Diagrama de despliegue | TODOS | 60 min | 60 min
+Hacer la vista de desarrollo- Diagrama de paquetes | TODOS | 60 min | 60 min
+Plantear una medida para el primer objetivo en equipo (ver presentación) | Mauricio | 30 min | 30 min
+Plantear una medida para el segundo objetivo en equipo (ver presentación) | Sergio | 30 min | 30 min
+Plantear una medida para el tercer objetivo en equipo (ver presentación) | Mario| 30 min | 30 min
+Plantear una medida para el primer objetivo de cada integrante (ver presentación) | Luis Felipe| 30 min | 30 min
+Plantear una medida para el segundo objetivo de cada integrante (ver presentación) | Alejandro | 30 min | 30 min
+Plantear una medida para el tercero objetivo de cada integrante (ver presentación) | Viviana | 30 min | 30 min
