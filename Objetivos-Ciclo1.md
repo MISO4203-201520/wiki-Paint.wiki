@@ -47,5 +47,6 @@ En este orden de ideas, para el cumplimiento de los objetivos del Ciclo 1 del pr
 |2|Número de requerimientos propuestos y priorizados individualmente /<br /> Número de requerimientos totales| 100%| 100%| 100%| 100%| 100%| 100%|
 |3|Número de reuniones a las que asistió / <br /> Numero total de reuniones  | 100%| 100%| 100%| 100%| 100%| 100%|
 |3| % de riesgos aprobados  | 100%| 100%| 100%| 100%| 100%| 100%|
+|3| % de roles y resonsabilidades aceptados  | 100%| 100%| 100%| 100%| 100%| 100%|
 
 *Estados:* En espera, Cumplido, No Cumplido
