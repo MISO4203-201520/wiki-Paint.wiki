@@ -30,9 +30,8 @@ A lo que respecta en la Calidad del Trabajo, se tomó como acuerdos las siguient
 
 ## Entregas a tiempo
 
-De acuerdo a la planeación realizada para ciclo de trabajo, los integrantes deberan hacer entregas de resultados en los tiempos pactados para la entrega; sin embargo, dado el caso en que se presente algún impediemente deberá segir la presente ruta de acción:
+De acuerdo a la planeación realizada para ciclo de trabajo, los integrantes deberán hacer entregas de resultados en los tiempos pactados para la entrega; sin embargo, dado el caso en que se presente algún impediemente deberá seguir la presente ruta de acción:
 
 - Sí el integrante del equipo por criterio propio o grupal es capaz de reconocer que no podrá hacer entrega en el tiempo pactado para la entrega, deberá informar en el menor tiempo posible al equipo vía Whatsapp en el grupo dispuesto para el trabajo, con la finalidad de buscar apoyo.
-- De igual manera, en el momento que ese prsenta un impedimiento, el lider de soporte deberá registrar el suceso en la Wiki del proyecto, para llevar el seguimiento del caso.
+- De igual manera, en el momento que ese presenta un impedimento, el líder de soporte deberá registrar el suceso en la Wiki del proyecto, para llevar el seguimiento del caso.
 - En el momento en el que se represente el impedimento, todos los miembros del equipo mediante la descripción dispuesta en la Wiki para el mismo, deberá apoyo en la solución del problema en la medida que le sea posible, con el propósito de encontrar una solución oportuna.
-
