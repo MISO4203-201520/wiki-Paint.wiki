@@ -45,7 +45,5 @@ En este orden de ideas, para el cumplimiento de los objetivos del Ciclo 1 del pr
 |2|Número de tecnologías analizadas /<br /> Número de tecnologías del proyecto| 100%| 100%| 100%| 100%| 100%| 100%|
 |2|Número de actividades realizadas para integración continua /<br /> Número de actividades totales de integración continua.| 0%| 0%| 0%| 0%| 0%| 0%|
 |2|Número de requerimientos propuestos y priorizados individualmente /<br /> Número de requerimientos totales| 100%| 100%| 100%| 100%| 100%| 100%|
-|3|Medida 3|  0%| 0%| 0%| 0%| 0%| 0%|
-|4|Medida 4| | | | | | |
 
 *Estados:* En espera, Cumplido, No Cumplido
