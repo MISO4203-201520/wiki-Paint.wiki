@@ -1,0 +1,1 @@
+# Análisis del código actual - Sonar
