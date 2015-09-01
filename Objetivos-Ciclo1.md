@@ -32,9 +32,9 @@ En este orden de ideas, para el cumplimiento de los objetivos del Ciclo 1 del pr
 
 |Tipo de Objectivo|N° de Objetivo|Medida|Resultado Esperada|Estado|
 |---|---|---|---|---|
-|Grupo|1|Medida grupal 1|Resultado esperado 1|En espera|
-|Grupo|2|Medida grupal 2|Resultado esperado 2|En espera|
-|Grupo|3|Medida grupal 3|Resultado esperado 3|En espera|
+|Grupo|1|(# integrantes que aceptan los req./Total # int.)*100|100%|En espera|
+|Grupo|2|(# integrantes que tienen  el ambiente listo/Total # int.)*100|100%|En espera|
+|Grupo|3|(# total req. desarrollados/Total # req.)|0%|En espera|
 
 |Objetivo Individual|Medida|Viviana Salcedo|Mauricio Amaya|Sergio Bustos|Mario Lancheros|Alejandro Perez|Felipe Mendivelso|
 |---|---|---|---|---|---|---|---|---|
