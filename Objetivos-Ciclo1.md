@@ -33,6 +33,8 @@ En este orden de ideas, para el cumplimiento de los objetivos del Ciclo 1 del pr
 |Tipo de Objectivo|N° de Objetivo|Medida|Resultado Esperada|Estado|
 |---|---|---|---|---|
 |Grupo|1|(# integrantes que aceptan los req./<br />Total # int.)*100|100%|Completado|
+|Grupo|1|(# integrantes que tienen  el ambiente listo/<br />Total # int.)*100|100%|Completado|
+|Grupo|1|(# total req. desarrollados/<br />Total # req.)*100|0%|Completado|
 |Grupo|2|(# integrantes que tienen  el ambiente listo/<br />Total # int.)*100|100%|Completado|
 |Grupo|3|(# total req. desarrollados/<br />Total # req.)*100|0%|En espera|
 
