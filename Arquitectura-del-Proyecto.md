@@ -10,7 +10,7 @@ Figura 2. Diagrama de Componentes
 ![](https://dl.dropboxusercontent.com/u/37766465/diagramaDespliegue.png)
 Figura 3. Diagrama de Despliegue
 
-De acuerdo con el diagrama, existe un servidor de aplicaciones Glassfish versión 4.0, en el cual se encuentran desplegadas las capas web y lógica de la aplicación. Este servidor se comunica con un servidor de base de datos Postgresql versión 9.3. Por otras parte, los usuarios se comunican con la capa web por medio de REST, HTML 5 y JavaScript.
+De acuerdo con el diagrama, existe un servidor de aplicaciones Glassfish versión 4.0, en el cual se encuentran desplegadas las capas web y lógica de la aplicación. Este servidor se comunica con un servidor de base de datos Postgresql versión 9.3. Por otra parte, los usuarios se comunican con la capa web por medio de REST, HTML 5 y JavaScript.
 
 # Vista de Desarrollo
 
