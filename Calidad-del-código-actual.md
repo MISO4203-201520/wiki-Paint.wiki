@@ -8,13 +8,13 @@ Versión 1.0.0
 
 ## 6. Cobertura del código
 Sonar permite identificar y evaluar el código para conocer la cobertura actual. En especial el MarketPlace de Obras de Arte cuenta con 56 pruebas unitaria localizadas en la carpeta `src/test/java/co/edu/uniandes/csw/artmarketplace/tests`. Estas pruebas se distribuyen en cada una de las entidades desarrolladas hasta el momento. Además, por cada entidad se presentan tanto pruebas unitarias de lógica y de persistencia. Como es posible observar por cada archivo existen al rededor de 7 pruebas unitarias, estas son:
-1.	`createXXXTest()`
-2.	`getXXXsTest()`
-3.	`getXXXTest()`
-4.	`deleteXXXTest()`
-5.	`updateXXXTest()`
-6.	`getXXXPaginationTest()`
-7.	`findByName()`
+1. `createXXXTest()`
+2. `getXXXsTest()`
+3. `getXXXTest()`
+4. `deleteXXXTest()`
+5. `updateXXXTest()`
+6. `getXXXPaginationTest()`
+7. `findByName()`
 
 Para cada una de estas pruebas, se obtuvo un resultado adecuado, 100 % de las pruebas son exitosas. Vale la pena mencionar que hasta el momento, la cobertura del código se enfoca solo en un CRUD básico.
 
