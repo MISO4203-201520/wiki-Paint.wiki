@@ -25,3 +25,4 @@ Crear el Front end del requerimiento 5 para buscar la obra de arte más barata d
 Crear el Front end del requerimiento 5 para buscar el artista que ofrece una obra de arte específica. | Alejandro | 30 min | 30 min
 Crear el Backend (servicio rest, ejb, consulta JPQL) del requerimiento 5 para buscar el artista que ofrece una obra de arte específica. | Alejandro | 30 min | 20 min
 Crear el Backend (servicio rest, ejb, consulta JPQL) del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro |  30 min | 20 min
+Análizar las métricas de Sonar de Deuda Técnica | Alejandro |  45 min | 35 min
