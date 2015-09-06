@@ -13,14 +13,13 @@ Sonar nos permitió analizar las siguientes métricas respecto a la deuda técni
 
 * **Technical Debt Ratio:** El proyecto tiene un porcentaje de deuda técnica de 0.8%. Calculado según el esfuerzo requerido para corregir malas prácticas de desarrollo y el tamaño del proyecto en líneas de código. 
 
-* **Issues:** En el proyecto existen 77 evidencias de malas prácticas de desarrollo y baja calidad de código. 
-
-* * **Blocker:** No existen evidencias bloqueantes que hagan que el producto no se pueda usar en producción.
-* * **Critical:** Existen 6 evidencias críticas que pueden generar un comportamiento inesperado en producción pero sin afectar la integridad del producto.
-* * **Major:** 54 evidencias tienen un gran impacto en el desarrollo del producto debido a su complejidad ciclomatica.  
-* * **Minor:** 14 evidencias que impactan poco en el desarrollo del producto como convenciones y estándares de nombres.
-* * **Info:** Existen 3 evidencias que no están clasificadas en las anteriores categorías debido a que no se sabe que impacto pueden generar al proyecto.  
-* * **Debt:** 1 día se demoraría el arreglo de todas las evidencias encontradas que reflejan las malas prácticas de desarrollo existentes en el proyecto mp-art.
+* **Issues:** En el proyecto existen 77 evidencias de malas prácticas de desarrollo y baja calidad de código.
+  * **Blocker:** No existen evidencias bloqueantes que hagan que el producto no se pueda usar en producción.
+  * **Critical:** Existen 6 evidencias críticas que pueden generar un comportamiento inesperado en producción pero sin afectar la integridad del producto.
+  * **Major:** 54 evidencias tienen un gran impacto en el desarrollo del producto debido a su complejidad ciclomatica.  
+  * **Minor:** 14 evidencias que impactan poco en el desarrollo del producto como convenciones y estándares de nombres.
+  * **Info:** Existen 3 evidencias que no están clasificadas en las anteriores categorías debido a que no se sabe que impacto pueden generar al proyecto.  
+  * **Debt:** 1 día se demoraría el arreglo de todas las evidencias encontradas que reflejan las malas prácticas de desarrollo existentes en el proyecto mp-art.
 
 La mayoría de deuda técnica que se debe corregir tiene que ver con mantenibilidad y modificabilidad del código fuente, es decir que tan fácil se puede modificar el código existente y agregar nuevas funcionalidades. Otro aspecto a corregir es la confiabilidad del sistema. Se deber corregir evidencias que posiblemente generar comportamiento no predecible en ejecución. 
 
