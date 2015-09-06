@@ -21,3 +21,4 @@ Plantear una medida para el tercer objetivo en equipo (ver presentación) | Mari
 Plantear una medida para el primer objetivo de cada integrante (ver presentación) | Luis Felipe| 30 min | 30 min
 Plantear una medida para el segundo objetivo de cada integrante (ver presentación) | Alejandro | 30 min | 30 min
 Plantear una medida para el tercero objetivo de cada integrante (ver presentación) | Viviana | 30 min | 30 min
+Crear el Front end del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro | 30 min |50 min
