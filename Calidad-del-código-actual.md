@@ -6,6 +6,25 @@ Versión 1.0.0
 
 ![Versión 1.0.0](https://raw.githubusercontent.com/MISO4203-201520/wiki-Paint/master/Documentos/Calidad%20de%20C%C3%B3digo/ArtMarketPlace-code-version-1.0.0.png)
 
+## 5. Deuda Técnica
+Sonar nos permitió analizar las siguientes métricas respeocto a la deuda técnica del proyect mp-art
+
+* **SQALE Rating:** Según las métricas de calidad de SonarQube calculadas según SQALE (Software Quality Assessment based on Lifecycle Expectations), el proyecto tiene una calificación de A que indica que es un proyecto de calidad con poca deuda técnica. La escala se encuentra entre A como mejor nota y E como peor nota.
+
+* **Technical Debt Ratio:** El proyecto tiene un porcentaje de deuda técnica de 0.8%. Calculado según el esfuerzo requerido para corregir malas prácticas de desarrollo y el tamaño del proyecto en líneas de código. 
+
+* **Issues:** En el proyecto existen 77 evidencias de malas prácticas de desarrollo y baja calidad de código. 
+
+** **Blocker:** No existen evidencias bloqueantes que hagan que el producto no se pueda usar en producción.
+** **Critical:** Existen 6 evidencias críticas que pueden generar un comportamiento inesperado en producción pero sin afectar la integridad del producto.
+** **Major:** 54 evidencias tienen un gran impacto en el desarrollo del producto debido a su complejidad ciclomatica.  
+** **Minor:** 14 evidencias que impactan poco en el desarrollo del producto como convenciones y estándares de nombres.
+** **Info:** Existen 3 evidencias que no están clasificadas en las anteriores categorías debido a que no se sabe que impacto pueden generar al proyecto.  
+** **Debt:** 1 día se demoraría el arreglo de todas las evidencias encontradas que reflejan las malas prácticas de desarrollo existentes en el proyecto mp-art.
+
+La mayoría de deuda técnica que se debe corregir tiene que ver con mantenibilidad y modificabilidad del código fuente, es decir que tan fácil se puede modificar el código existente y agregar nuevas funcionalidades. Otro aspecto a corregir es la confiabilidad del sistema. Se deber corregir evidencias que posiblemente generar comportamiento no predecible en ejecución. 
+
+
 ## 6. Cobertura del código
 Sonar permite identificar y evaluar el código para conocer la cobertura actual. En especial el MarketPlace de Obras de Arte cuenta con 56 pruebas unitaria localizadas en la carpeta `src/test/java/co/edu/uniandes/csw/artmarketplace/tests`. Estas pruebas se distribuyen en cada una de las entidades desarrolladas hasta el momento. Además, por cada entidad se presentan tanto pruebas unitarias de lógica y de persistencia. Como es posible observar por cada archivo existen al rededor de 7 pruebas unitarias, estas son:
 
