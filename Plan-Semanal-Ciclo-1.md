@@ -22,3 +22,6 @@ Plantear una medida para el primer objetivo de cada integrante (ver presentació
 Plantear una medida para el segundo objetivo de cada integrante (ver presentación) | Alejandro | 30 min | 30 min
 Plantear una medida para el tercero objetivo de cada integrante (ver presentación) | Viviana | 30 min | 30 min
 Crear el Front end del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro | 30 min |50 min
+Crear el Front end del requerimiento 5 para buscar el artista que ofrece una obra de arte específica. | Alejandro | 30 min | 30 min
+Crear el Backend (servicio rest, ejb, consulta JPQL) del requerimiento 5 para buscar el artista que ofrece una obra de arte específica. | Alejandro | 30 min | 20 min
+Crear el Backend (servicio rest, ejb, consulta JPQL) del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro |  30 min | 20 min
