@@ -36,7 +36,7 @@ Desarrollo Requerimiento 2  | Sergio|  |
 Desarrollo Requerimiento 3  | Mario|  | 
 Desarrollo Requerimiento 4  | Luis| 30 min. | 25 min. |
 Desarrollo Requerimiento 5  | Alejandro|  | 
-**Desarrollo Requerimiento 6**  | Viviana|  | 
+**Desarrollo Requerimiento 6**  | Viviana| - | -
 Back-End. Agregar campo en el DTO de artwork con getters y setters  | Viviana| 30 min. | 45 min.
 Back-End. Agregar campo en la Entidad de artwork con getters y setters  | Viviana| 30 min. | 30 min.
 Back-End. Actualizar campo en el archivo Converter de Artwork  | Viviana| 45 min. | 30 min.
