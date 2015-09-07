@@ -6,6 +6,24 @@ Versión 1.0.0
 
 ![Versión 1.0.0](https://raw.githubusercontent.com/MISO4203-201520/wiki-Paint/master/Documentos/Calidad%20de%20C%C3%B3digo/ArtMarketPlace-code-version-1.0.0.png)
 
+## 4. Complejidad
+La Complejidad Ciclomática es una métrica de software que proporciona una medida cuantitativa de la complejidad lógica de una aplicación, a partir del número de caminos independientes dentro de un fragmento código y la cota superior del número de pruebas que se debe realizar para asegurar que se ejecuta cada sentencia al menos una vez.
+
+Su proponente, Thomas McCabe define los siguientes puntos referencia para la evaluación del código, sin embargo, esto están sujetos al contexto de la aplicación, los objetivos de la organización propietaria del producto y el tipo de aplicación.
+
+|Valor|Interpretación|
+|--|--|
+|1-10|Sencillo, sin mucho riegos|
+|11-20|Medianamente complejo, con un riesgos moderados|
+|21-50|Fragmentos complejos, con medio-alto riesgo|
+|51-Infinito|Fragmentos inestables, con altos riesgos.|
+
+En ese orden de ideas y de acuerdo con el análisis realizado por la herramienta de análisis de calidad de código, el resultado de la Complejidad Climatica del MarketPlace de Obras de Arte es excelente, dado que: 
+
+* La complejidad en métodos al obtener una puntación de 1.8, refleja que son sencillos y sin muchos riesgos, lo que conlleva a una facil mantenibilidad de la aplicación.
+* La complejidad en clases es de 5.6, que refleja una estructura clara, facíl de comprender y con pocas estructuras que puedan conllevar a fallos de la aplicación.
+* En cuanto a la complejidad fichero, un puntaje de 6.2 señala que la estructura del proyecto en términos de su organización es sencilla, que tiene claramente definido directorios según funciones y que conlleva a que la aplicación de fácil compresión, mantenibilidad y prueba.
+
 ## 5. Deuda Técnica
 Sonar nos permitió analizar las siguientes métricas respecto a la deuda técnica del proyecto mp-art
 
