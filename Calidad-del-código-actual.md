@@ -12,7 +12,7 @@ La Complejidad Ciclomática es una métrica de software que proporciona una medi
 Su proponente, Thomas McCabe define los siguientes puntos referencia para la evaluación del código, sin embargo, esto están sujetos al contexto de la aplicación, los objetivos de la organización propietaria del producto y el tipo de aplicación.
 
 |Valor|Interpretación|
-|--|--|
+|---|---|
 |1-10|Sencillo, sin mucho riegos|
 |11-20|Medianamente complejo, con un riesgos moderados|
 |21-50|Fragmentos complejos, con medio-alto riesgo|
