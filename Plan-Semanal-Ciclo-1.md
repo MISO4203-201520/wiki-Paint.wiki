@@ -28,7 +28,7 @@ Crear el Backend (servicio rest, ejb, consulta JPQL) del requerimiento 5 para bu
 Crear el Backend (servicio rest, ejb, consulta JPQL) del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro |  30 min | 20 min
 Análizar las métricas de Sonar de Deuda Técnica | Alejandro |  45 min | 35 min
 
-## Semana 1
+## Semana 2
 Tarea | Integrante | Tiempo estimado (hrs) | Tiempo Real (hrs)
 :-- | :--: | :--: | :--: | --:
 Desarrollo Requerimiento 1  | Mauricio|  | 
