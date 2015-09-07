@@ -34,7 +34,7 @@ Tarea | Integrante | Tiempo estimado (hrs) | Tiempo Real (hrs)
 Desarrollo Requerimiento 1  | Mauricio|  | 
 Desarrollo Requerimiento 2  | Sergio|  | 
 Desarrollo Requerimiento 3  | Mario|  | 
-Desarrollo Requerimiento 4  | Luis|  | 
+Desarrollo Requerimiento 4  | Luis| 30 min. | 25 min. |
 Desarrollo Requerimiento 5  | Alejandro|  | 
 Desarrollo Requerimiento 6  | Viviana|  | 
 Ingresar tareas y tiempos de estimación de requerimeintos a wiki  | TODOS| 15 min. | 
