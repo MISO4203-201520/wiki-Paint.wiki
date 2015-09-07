@@ -37,10 +37,10 @@ Desarrollo Requerimiento 3  | Mario|  |
 Desarrollo Requerimiento 4  | Luis| 30 min. | 25 min. |
 Desarrollo Requerimiento 5  | Alejandro|  | 
 **Desarrollo Requerimiento 6**  | Viviana| - | -
-Back-End. Agregar campo en el DTO de artwork con getters y setters  | Viviana| 30 min. | 45 min.
-Back-End. Agregar campo en la Entidad de artwork con getters y setters  | Viviana| 30 min. | 30 min.
-Back-End. Actualizar campo en el archivo Converter de Artwork  | Viviana| 45 min. | 30 min.
-Front-End. Agregar campo al modelo de artwork  | Viviana| 20 min. | 15 min.
+Back-End. Agregar campo en el DTO de artwork con getters y setters  | Viviana| 30 min. | 25 min.
+Back-End. Agregar campo en la Entidad de artwork con getters y setters  | Viviana| 30 min. | 10 min.
+Back-End. Actualizar campo en el archivo Converter de Artwork  | Viviana| 30 min. | 25 min.
+Front-End. Agregar campo al modelo de artwork  | Viviana| 15 min. | 10 min.
 Front-End. Crear una nueva plantilla del catalogo que incluya nuevo campo | Viviana| 45 min. | 75 min.
 Ingresar tareas y tiempos de estimación de requerimeintos a wiki  | TODOS| 15 min. | 
 Actualizar tiempo real  | TODOS| 10 min. | 
