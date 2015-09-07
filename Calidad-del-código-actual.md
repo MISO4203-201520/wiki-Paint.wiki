@@ -8,7 +8,9 @@ Versión 1.0.0
 
 ## 1. Documentación
 Esta métrica indica que porcentaje del código ha sido documentado o cuenta con comentarios, todo esto siguiendo la regla definida en el SonarQube de mínimo un 25% de densidad de comentarios por archivo.
+
 La densidad es calculada según la siguiente formula:
+
 Densidad de líneas de comentarios = Líneas de comentarios / (Líneas de código + Líneas de comentarios) * 100
 
 
