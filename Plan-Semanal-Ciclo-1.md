@@ -34,15 +34,17 @@ Tarea | Integrante | Tiempo estimado (hrs) | Tiempo Real (hrs)
 Desarrollo Requerimiento 1  | Mauricio|  | 
 Desarrollo Requerimiento 2  | Sergio|  | 
 Desarrollo Requerimiento 3  | Mario|  | 
-Desarrollo Requerimiento 4  | Luis|  |  |
+Desarrollo Requerimiento 4  | Luis| 30 min. | 25 min. |
 Desarrollo Requerimiento 5  | Alejandro|  | 
+**Desarrollo Requerimiento 6**  | Viviana|  | 
+Desarrollo Requerimiento 6  | Viviana|  | 
 Desarrollo Requerimiento 6  | Viviana|  | 
 Ingresar tareas y tiempos de estimación de requerimeintos a wiki  | TODOS| 15 min. | 
 Actualizar tiempo real  | TODOS| 10 min. | 
 Análisis de métricas Sonar: Documentación  | Mauricio| 45 min. | 
 Análisis de métricas Sonar: Líneas de Código  | Sergio| 45 min. | 
 Análisis de métricas Sonar: Duplicados  | Mario| 45 min. | 
-Análisis de métricas Sonar: Complejidad  | Luis| 45 min. | 25 min. |
+Análisis de métricas Sonar: Complejidad  | Luis| 45 min. | 
 Análisis de métricas Sonar: Deuda Técnica (incluye géfica y calificación SQALE)  | Alejandro| 45 min. | 
 Análisis de métricas Sonar: Cobertura de código  | Viviana| 45 min. | 50 min.
 Agregar análisis a wiki  | TODOS| 15 min. | 
