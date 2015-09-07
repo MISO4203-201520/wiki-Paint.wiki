@@ -6,6 +6,12 @@ Versión 1.0.0
 
 ![Versión 1.0.0](https://raw.githubusercontent.com/MISO4203-201520/wiki-Paint/master/Documentos/Calidad%20de%20C%C3%B3digo/ArtMarketPlace-code-version-1.0.0.png)
 
+## 1. Documentación
+Esta métrica indica que porcentaje del código ha sido documentado o cuenta con comentarios, todo esto siguiendo la regla definida en el SonarQube de mínimo un 25% de densidad de comentarios por archivo.
+La densidad es calculada según la siguiente formula:
+Densidad de líneas de comentarios = Líneas de comentarios / (Líneas de código + Líneas de comentarios) * 100
+
+
 ## 4. Complejidad
 La Complejidad Ciclomática es una métrica de software que proporciona una medida cuantitativa de la complejidad lógica de una aplicación, a partir del número de caminos independientes dentro de un fragmento código y la cota superior del número de pruebas que se debe realizar para asegurar que se ejecuta cada sentencia al menos una vez.
 
