@@ -13,3 +13,6 @@
 * [[Lista de Requerimientos|Lista de Requerimientos]]
 * [[Plan Global|Plan Global]]
 * [[Plan Semanal|Plan Semanal Ciclo 1]]
+
+## Conclusión
+* [[Reflexión|Reflexión]]
