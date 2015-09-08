@@ -46,20 +46,20 @@ Modificar shiro.ini, guardar apiKey y modificar app.js| Mario | 30 min |30 min
 Generar entidad, DTO, converter, lógica de negocio y servicio para Admin| Mario | 120 min |60 min
 Generar el Front-End para acceder a la funcionalidad| Mario | 120 min | 240 min
 Pruebas funcionales del requerimiento| Mario | 60 min | 60 min
-**Desarrollo Requerimiento 4**  | Luis|  |  |
-Back-end - Creación de las entidad Question | 30 min. | 30 min. |
-Back-end - Creación de la clase DTO para Pregunta | 30 min. | 30 min. |
-Back-end - Construcción de la clase Converter para el DTO | 25 min. | 30 min. |
-Back-end - Definición de Interface y Lógica para la Pregunta | 40 min. | 20 min |
-Back-end - Creación del Servicio para Preguntas | 20 min | 25 min |
-Back-end - Creación del método de envió de correos en la lógica | 35 min. | 30 min. |
-Back-end - Modificación del servicio ArtworkService para implementar la creación de preguntas. | 30 min | 45 min. |
-Front-end - Creación del Servicio en AngularJS para las pregunta | 20 min. | 15 min.|
-Front-end - Creación del Modelo en AngularJS para las preguntas | 20 min | 15 min. |
-Front-end - Creación del Controlador en AngularJS para las preguntas | 20 min | 20 min |
-Front-end - Modificación del controlador de Artwork para hacer las preguntas | 35 min. | 45 min. |
-Front-end - Modificación del index para incluir los archivos de gestión de preguntas | 5 min. | 5min |
-Front-end - Modificación del template del catalogo par incluir del modal de preguntas | 25 min. | 40 min. |
+**Desarrollo Requerimiento 4** | Luis |250 min. |305 min.
+Back-end - Creación de las entidad Question | Luis |15 min. |15 min.
+Back-end - Creación de la clase DTO para Pregunta | Luis |15 min. |15 min.
+Back-end - Construcción de la clase Converter para el DTO | Luis |15 min. |15 min.
+Back-end - Definición de Interface y Lógica para la Pregunta | Luis |15 min. |20 min.
+Back-end - Creación del Servicio para Preguntas | Luis |20 min. |25 min.
+Back-end - Creación del método de envió de correos en la lógica |Luis |35 min. |30 min.
+Back-end - Modificación del servicio ArtworkService para implementar la creación de preguntas. |Luis |30 min. |45 min.
+Front-end - Creación del Servicio en AngularJS para las pregunta |Luis |10 min. |15 min.
+Front-end - Creación del Modelo en AngularJS para las preguntas |Luis |10 min. |15 min.
+Front-end - Creación del Controlador en AngularJS para las preguntas |Luis |20 min. |20 min.
+Front-end - Modificación del controlador de Artwork para hacer las preguntas |Luis |35 min. |45 min.
+Front-end - Modificación del index para incluir los archivos de gestión de preguntas |Luis |5 min. |5 min.
+Front-end - Modificación del template del catalogo par incluir del modal de preguntas |Luis |25 min. |40 min.
 **Desarrollo Requerimiento 5**  | Alejandro| - | -
 Crear el Front-End del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro | 30 min |50 min
 Crear el Front-End del requerimiento 5 para buscar el artista que ofrece una obra de arte específica. | Alejandro | 30 min | 30 min
