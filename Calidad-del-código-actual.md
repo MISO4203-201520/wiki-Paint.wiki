@@ -20,6 +20,7 @@ De acuerdo con los resultados de Sonar, las líneas de código aumentaron a 3.73
 * 2.917 líneas Java
 * 570 líneas de JavaScript
 * 252 líneas web
+
 Una vez finalizados los requerimientos del ciclo 1, se tiene la siguiente distribución:
 * 89 ficheros
 * 356 métodos
