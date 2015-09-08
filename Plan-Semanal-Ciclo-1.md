@@ -34,7 +34,12 @@ Front-End. Agregar modelo de pago para la gestión en el Crud. | Mauricio | 15 m
 Front-End. Crear servicio para la conectar la vista con el servicio REST. | Mauricio | 30 min. | 30 min.
 Front-End. Crear vista para solicitar información de pago y guardar. | Mauricio | 45 min. | 45 min.
 Desarrollo Requerimiento 2  | Sergio|  | 
-Desarrollo Requerimiento 3  | Mario|  | 
+**Desarrollo Requerimiento 3**  | Mario| - | -
+Crear cuenta en stormpath y creación de rol de administrador. | Mario | 20 min |20 min
+Modificar shiro.ini, guardar apiKey y modificar app.js| Mario | 30 min |30 min
+Generar entidad, DTO, converter, lógica de negocio y servicio para Admin| Mario | 120 min |60 min
+Generar el Front-End para acceder a la funcionalidad| Mario | 120 min | 240 min
+Pruebas funcionales del requerimiento| Mario | 60 min | 60 min
 Desarrollo Requerimiento 4  | Luis| 30 min. | 25 min. |
 **Desarrollo Requerimiento 5**  | Alejandro| - | -
 Crear el Front-End del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro | 30 min |50 min
