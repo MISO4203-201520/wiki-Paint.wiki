@@ -39,6 +39,7 @@ Creación de clases para persistencia de comentarios. | Sergio | 30 min | 5 min
 Implementar la lógica de negocio Backend. | Sergio | 60 min | 120 min
 Implementar la lógica de negocio Frontend. | Sergio | 60 min | 90 min
 Realizar pruebas funcionales. | Sergio | 60 min | 30 min
+Solución de problemas técnicos varios. | Sergio | 30 min | 120 min
 **Desarrollo Requerimiento 3**  | Mario| - | -
 Crear cuenta en stormpath y creación de rol de administrador. | Mario | 20 min |20 min
 Modificar shiro.ini, guardar apiKey y modificar app.js| Mario | 30 min |30 min
