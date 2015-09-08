@@ -63,7 +63,7 @@ Actualizar tiempo real  | TODOS| 10 min. |
 Análisis de métricas Sonar: Documentación  | Mauricio| 45 min. | 45 min. 
 Análisis de métricas Sonar: Líneas de Código  | Sergio| 45 min. | 20 min.
 Análisis de métricas Sonar: Duplicados  | Mario| 45 min. | 
-Análisis de métricas Sonar: Complejidad  | Luis| 45 min. | 
+Análisis de métricas Sonar: Complejidad  | Luis| 45 min. | 35 min|
 Análisis de métricas Sonar: Deuda Técnica (incluye géfica y calificación SQALE)  | Alejandro| 45 min. | 30 min
 Análisis de métricas Sonar: Cobertura de código  | Viviana| 45 min. | 50 min.
 Agregar análisis a wiki  | TODOS| 15 min. | 
