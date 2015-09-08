@@ -15,6 +15,9 @@ Densidad de líneas de comentarios = Líneas de comentarios / (Líneas de códig
 
 El porcentaje de documentación para el proyecto es de 68.8 %. Sin embargo se puede encontrar que en muchos de los archivos existen comentarios con valores auto generados que no describen el código, lo que cual incrementa el porcentaje de documentación sin que este sea real.
 
+## 2. Líneas de código
+
+
 ## 4. Complejidad
 La Complejidad Ciclomática es una métrica de software que proporciona una medida cuantitativa de la complejidad lógica de una aplicación, a partir del número de caminos independientes dentro de un fragmento código y la cota superior del número de pruebas que se debe realizar para asegurar que se ejecuta cada sentencia al menos una vez.
 
