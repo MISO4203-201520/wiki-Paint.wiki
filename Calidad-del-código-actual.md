@@ -16,7 +16,15 @@ Densidad de líneas de comentarios = Líneas de comentarios / (Líneas de códig
 El porcentaje de documentación para el proyecto es de 68.8 %. Sin embargo se puede encontrar que en muchos de los archivos existen comentarios con valores auto generados que no describen el código, lo que cual incrementa el porcentaje de documentación sin que este sea real.
 
 ## 2. Líneas de código
-
+De acuerdo con los resultados de Sonar, las líneas de código aumentaron a 3.739, las cuales se distribuyen de la siguiente manera:
+* 2.917 líneas Java
+* 570 líneas de JavaScript
+* 252 líneas web
+Una vez finalizados los requerimientos del ciclo 1, se tiene la siguiente distribución:
+* 89 ficheros
+* 356 métodos
+* 19 directorios
+* 63 clases
 
 ## 4. Complejidad
 La Complejidad Ciclomática es una métrica de software que proporciona una medida cuantitativa de la complejidad lógica de una aplicación, a partir del número de caminos independientes dentro de un fragmento código y la cota superior del número de pruebas que se debe realizar para asegurar que se ejecuta cada sentencia al menos una vez.
