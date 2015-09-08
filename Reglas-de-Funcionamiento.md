@@ -7,7 +7,7 @@ Para el desarrollo del proyecto asignado al grupo de desarrollo "Paint", se tomo
 - Cada integrante es responsable de distribución su horas de trabajo según lo requiera para cumplir con la tarea asignada.
 - Se llevaran acabo reunión bien sean presenciales y/o virtuales según se haya definido prevamiente con el equipo.
 - El día Jueves a las 10:00 p.m. a 10:15 p.m, como reunión de seguimiento de actividades, donde cada miembro da a conocer el avance de sus tareas.
-- El día Sabado de 7:00 p.m. a 8:30 p.m. se llevara una jornada de trabajo extensa, donde se hara control de las actividades en detalle y se tomaran decisiones frente al proyecto.
+- El día Domingo de 11:00 a.m. a 1:00 p.m. se llevara una jornada de trabajo extensa, donde se hara control de las actividades en detalle y se tomaran decisiones frente al proyecto.
 
 ## Comunicación
 
