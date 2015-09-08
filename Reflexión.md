@@ -4,6 +4,8 @@
 ###  Proceso
 * El proceso de desarrollo de planeación semanal ayudo a asignar las tareas del ciclo 1 a cada integrante para que todos estén involucrados en el proceso y en el producto.
 
+* Las reuniones realizadas durante el ciclo fueron efectivas en cuanto al entendimiento de las diferentes tareas y para la resolución de dudas técnicas cuando éstas se presentaron.
+
 ###  Métricas
 * La integración del proyecto con Sonar nos ayudó a tener visibilidad de la deuda técnica actual. Cada integrante del equipo es consciente de que deuda técnica aporto al proyecto en el desarrollo asignado a cada uno.
 
