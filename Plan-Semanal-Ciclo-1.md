@@ -26,7 +26,13 @@ Plantear una medida para el tercero objetivo de cada integrante (ver presentaci�
 ## Semana 2
 Tarea | Integrante | Tiempo estimado (hrs) | Tiempo Real (hrs)
 :-- | :--: | :--: | :--: | --:
-Desarrollo Requerimiento 1  | Mauricio|  | 
+**Desarrollo Requerimiento 1**  | Mauricio|  | 
+Back-End. Agregar nueva entidad, DTO y converters para entity de pago.  | Mauricio | 60 min. | 60 min.
+Back-End. Agregar nuevas clases para habilitar el servicio para pago.  | Mauricio | 50 min. | 50 min.
+Front-End. Crear servicio Rest para la entidad pago. | Mauricio | 45 min. | 45 min.
+Front-End. Agregar modelo de pago para la gestión en el Crud. | Mauricio | 15 min. | 15 min.
+Front-End. Crear servicio para la conectar la vista con el servicio REST. | Mauricio | 30 min. | 30 min.
+Front-End. Crear vista para solicitar información de pago y guardar. | Mauricio | 45 min. | 45 min.
 Desarrollo Requerimiento 2  | Sergio|  | 
 Desarrollo Requerimiento 3  | Mario|  | 
 Desarrollo Requerimiento 4  | Luis| 30 min. | 25 min. |
@@ -43,7 +49,7 @@ Front-End. Agregar campo al modelo de artwork  | Viviana| 15 min. | 10 min.
 Front-End. Crear una nueva plantilla del catalogo que incluya nuevo campo | Viviana| 45 min. | 75 min.
 Ingresar tareas y tiempos de estimación de requerimeintos a wiki  | TODOS| 15 min. | 
 Actualizar tiempo real  | TODOS| 10 min. | 
-Análisis de métricas Sonar: Documentación  | Mauricio| 45 min. | 
+Análisis de métricas Sonar: Documentación  | Mauricio| 45 min. | 45 min. 
 Análisis de métricas Sonar: Líneas de Código  | Sergio| 45 min. | 
 Análisis de métricas Sonar: Duplicados  | Mario| 45 min. | 
 Análisis de métricas Sonar: Complejidad  | Luis| 45 min. | 
