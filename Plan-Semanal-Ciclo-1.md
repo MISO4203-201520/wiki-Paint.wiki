@@ -30,6 +30,7 @@ Desarrollo Requerimiento 1  | Mauricio|  |
 Desarrollo Requerimiento 2  | Sergio|  | 
 Desarrollo Requerimiento 3  | Mario|  | 
 Desarrollo Requerimiento 4  | Luis| 30 min. | 25 min. |
+**Desarrollo Requerimiento 5**  | Alejandro| - | -
 Crear el Front end del requerimiento 5 para buscar la obra de arte más barata de un proveedor | Alejandro | 30 min |50 min
 Crear el Front end del requerimiento 5 para buscar el artista que ofrece una obra de arte específica. | Alejandro | 30 min | 30 min
 Crear el Backend (servicio rest, ejb, consulta JPQL) del requerimiento 5 para buscar el artista que ofrece una obra de arte específica. | Alejandro | 30 min | 20 min
