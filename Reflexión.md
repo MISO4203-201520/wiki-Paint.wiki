@@ -1,7 +1,5 @@
 ###  Producto
 * Respecto al producto, los requerimientos planteados para el Ciclo 1 de desarrollaron a cabalidad. Se realizó una reunión para verificar y validar que los requerimientos estuvieran completos.
-* 
-* 
 ###  Proceso
 * El proceso de desarrollo de planeación semanal ayudo a asignar las tareas del ciclo 1 a cada integrante para que todos estén involucrados en el proceso y en el producto.
 ###  Métricas
