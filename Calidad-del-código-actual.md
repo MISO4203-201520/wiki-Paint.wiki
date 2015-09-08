@@ -29,6 +29,13 @@ Una vez finalizados los requerimientos del ciclo 1, se tiene la siguiente distri
 
 Como se esperaba aumentaron considerablemente las líneas de código del proyecto con respecto a la versión base anterior, dado que en este momento se está cerrando el primer ciclo de desarrollo.
 
+## 3. Duplicados
+De acuerdo al informe de duplicados se identifica dentro de los resultados que 456 líneas de código están categorizadas como duplicadas, esto quiere decir el 13.9% del total de líneas de código.
+
+Aunque el porcentaje es alto, realizando una inspección de los incidentes reportados notamos que la gran mayoría de estos duplicados representan métodos set y get de atributos con mismo tipo y nombre que se encuentran en diferentes entidades y DTOs. Por otra parte existe otro grupo de líneas duplicadas que corresponden a sentencias iguales que comparten diferentes archivos .js pero que son necesarias para la implementación. 
+
+Debido a lo anterior, dichas repeticiones son necesarias y no expresan realmente malas prácticas de programación. 
+
 ## 4. Complejidad
 La Complejidad Ciclomática es una métrica de software que proporciona una medida cuantitativa de la complejidad lógica de una aplicación, a partir del número de caminos independientes dentro de un fragmento código y la cota superior del número de pruebas que se debe realizar para asegurar que se ejecuta cada sentencia al menos una vez.
 
