@@ -33,11 +33,11 @@ Front-End. Crear servicio Rest para la entidad pago. | Mauricio | 45 min. | 45 m
 Front-End. Agregar modelo de pago para la gestión en el Crud. | Mauricio | 15 min. | 15 min.
 Front-End. Crear servicio para la conectar la vista con el servicio REST. | Mauricio | 30 min. | 30 min.
 Front-End. Crear vista para solicitar información de pago y guardar. | Mauricio | 45 min. | 45 min.
-**Desarrollo Requerimiento 2**  | Sergio|  | 
+**Desarrollo Requerimiento 2**  | Sergio| - | -
 Creación del API para manejo de comentarios. | Sergio | 30 min | 5 min
 Creación de clases para persistencia de comentarios. | Sergio | 30 min | 5 min
-Implementar la lógica de negocio backend. | Sergio | 60 min | 120 min
-Implementar la lógica del negocio Frontend. | Sergio | 60 min | 90 min
+Implementar la lógica de negocio Backend. | Sergio | 60 min | 120 min
+Implementar la lógica de negocio Frontend. | Sergio | 60 min | 90 min
 Realizar pruebas funcionales. | Sergio | 60 min | 30 min
 **Desarrollo Requerimiento 3**  | Mario| - | -
 Crear cuenta en stormpath y creación de rol de administrador. | Mario | 20 min |20 min
@@ -60,7 +60,7 @@ Front-End. Crear una nueva plantilla del catalogo que incluya nuevo campo | Vivi
 Ingresar tareas y tiempos de estimación de requerimeintos a wiki  | TODOS| 15 min. | 
 Actualizar tiempo real  | TODOS| 10 min. | 
 Análisis de métricas Sonar: Documentación  | Mauricio| 45 min. | 45 min. 
-Análisis de métricas Sonar: Líneas de Código  | Sergio| 45 min. | 
+Análisis de métricas Sonar: Líneas de Código  | Sergio| 45 min. | 20 min.
 Análisis de métricas Sonar: Duplicados  | Mario| 45 min. | 
 Análisis de métricas Sonar: Complejidad  | Luis| 45 min. | 
 Análisis de métricas Sonar: Deuda Técnica (incluye géfica y calificación SQALE)  | Alejandro| 45 min. | 30 min
