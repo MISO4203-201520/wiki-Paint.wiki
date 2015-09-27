@@ -15,5 +15,8 @@
 * [[Plan Global|Plan Global]]
 * [[Plan Semanal|Plan Semanal Ciclo 2]]
 
+## Análisis y Diseño
+* [[Análisis y Diseño|Analisis Ciclo 2]]
+
 ## Conclusión
 * [[Reflexión|Reflexión Ciclo2]]
