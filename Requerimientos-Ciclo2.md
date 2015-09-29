@@ -10,5 +10,5 @@ El artista puede hacer comentarios sobre sus obras.
 El usuario puede consultar el perfil del artista. El perfil de Artista es una vista donde se puede visualizar la información del artista (Hoja de vida, información básica).
 #C2-R5_Registrar hoja de vida
 Un artista puede registrar información en su hoja de vida.
-#C2-R6_Calificación de Artista
+###C2-R6_Calificación de Artista
 Un comprador dentro del Marketplace puede calificar a un artista, y dicha calificación se debe almacenar en la base de datos.
