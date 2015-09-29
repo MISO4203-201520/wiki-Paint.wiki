@@ -13,7 +13,7 @@
 * Las reuniones realizadas durante el ciclo 2 fueron efectivas en cuanto al entendimiento de las diferentes tareas y para la resolución de dudas técnicas cuando éstas se presentaron.
 
 ###  Métricas
-*
+* El error de estimación del ciclo 2 fue de 32.07% 
 
 ###  Mejoramiento
 * En este segundo ciclo existió una mejor organización en la distribución de tareas al realizar un análisis y diseño previo que diera visibilidad a todo el equipo sobre como desarrollar los requerimientos del ciclo.
