@@ -17,13 +17,13 @@ Crear método en el servicio para obtener la información desde el backend | Mau
 Crear un template para mostrar el catálogo solamente de un artista específico | Mauricio | 6 horas 
 Modificar template del artista para que lo direccione al templante del catalogo por artista | Mauricio | 1 hora 
 Diseñar y aplicar las pruebas funcionales  asociadas con el catálogo por el artista y documentar el resultado en la Wiki | Mauricio | 4 horas 
-/artwork/catalog.tpl.html: Agregar el tipo de usuario (artista / comprador) a los comentarios. | Sergio | x horas 
-RemarkEntity.java: Agregar el tipo de usuario que realiza el comentario. | Sergio | x horas 
-RemarkDTO.java: Agregar el tipo de usuario que realiza el comentario. | Sergio | x horas 
-RemarkConverter.java: Agregar métodos para convertir el tipo de usuario entre Entity y DTO. | Sergio | x horas 
-ArtworkService.java: Agregar el tipo de usuario para invocar la creación de un comentario, validando que sólo el artista dueño de la obra pueda comentar como usuario artista. | Sergio | x horas 
-RemarkTest.java: Agregar pruebas para comentarios. | Sergio | x horas 
-Realizar pruebas funcionales. | Sergio | x horas 
+/artwork/catalog.tpl.html: Agregar el tipo de usuario (artista / comprador) a los comentarios. | Sergio | 30 minutos 
+RemarkEntity.java: Agregar el tipo de usuario que realiza el comentario. | Sergio | 1 hora
+RemarkDTO.java: Agregar el tipo de usuario que realiza el comentario. | Sergio | 1 hora 
+RemarkConverter.java: Agregar métodos para convertir el tipo de usuario entre Entity y DTO. | Sergio | 30 minutos
+ArtworkService.java: Agregar el tipo de usuario para invocar la creación de un comentario, validando que sólo el artista dueño de la obra pueda comentar como usuario artista. | Sergio | 2 hora 
+RemarkTest.java: Agregar pruebas para comentarios. | Sergio | 2 horas 
+Realizar pruebas funcionales. | Sergio | 2 hora
 Persistencia: Crear hoja de vida con getters y setters. | Viviana | 30 minutos
 Back-End: Crear Entidad de hoja de vida con getters y setters.  | Viviana | 30 minutos
 Back-End: Crear DTO de hoja de vida con getters y setters. | Viviana | 30 minutos
