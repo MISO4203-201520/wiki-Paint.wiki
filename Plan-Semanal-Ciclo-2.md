@@ -58,11 +58,11 @@ Agregar en ArtistPersistenceTest la prueba correspondiente a la calificación de
 Agregar en ArtistaServiceTest la prueba correspondiente a la calificación de artista  | Luis | 3 horas
 Diseñar y aplicar las pruebas funcionales correspondiente a la calificación de la artista, y documentar el resultado en la Wiki | Luis | 2 horas
 Solución de Issue  | Luis | 4 horas
-Servicio Requerimiento 4  | Mario | 2 horas
-Pruebas programador Requerimiento 4  | Mario | 2 horas
-Diseño Requerimiento 4 | Mario | 30 minutos
-Lógica de negocio requerimiento 4 | Mario | 2 horas
-Front end requerimiento 4  | Mario | 4 horas
-Crear mockup de consulta de hoja de vida. | Mario | 20 minutos
-Verificar fuentes a modificar para la consulta de la hoja de vida  | Mario | 20 minutos
-Issue Req 3 Ciclo 1  | Mario | 3 horas
+Servicio Requerimiento 4  | Mario | 2 horas | 2 horas
+Pruebas programador Requerimiento 4  | Mario | 2 horas | 2 horas
+Diseño Requerimiento 4 | Mario | 30 minutos | 30 minutos
+Lógica de negocio requerimiento 4 | Mario | 2 horas | 2 horas
+Front end requerimiento 4  | Mario | 4 horas | 4 horas
+Crear mockup de consulta de hoja de vida. | Mario | 20 minutos  | 20 minutos
+Verificar fuentes a modificar para la consulta de la hoja de vida  | Mario | 20 minutos | 20 minutos
+Issue Req 3 Ciclo 1  | Mario | 3 horas | 3 horas
