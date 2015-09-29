@@ -20,4 +20,6 @@
 
 * Para los siguientes ciclos de desarrollo, debemos pagar la deuda técnica que tiene el proyecto y organizar mejor el proceso de desarrollo con el fin de mejorar la calidad del producto.
 
-* Un tema a mejorar, corresponde al uso a la herramienta de seguimiento, puesto que la mayoria del equipo de desarrollo opto por dejar una tarea en esta "Fixed", sin embargo, para la gráfica de seguimiento (Burndown chart) era necesario que la tarea estuviese en "Verified". 
+* Un tema a mejorar, corresponde al uso a la herramienta de seguimiento, puesto que la mayoria del equipo de desarrollo opto por dejar una tarea en esta "Fixed", sin embargo, para la gráfica de seguimiento (Burndown chart) era necesario que la tarea estuviese en "Verified" para se considerada como finalizada.
+
+
