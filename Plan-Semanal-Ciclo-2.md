@@ -1,4 +1,4 @@
-Tarea | Integrante | Tiempo estimado (hrs) | Tiempo real (hrs) 
+Tarea | Integrante | Tiempo estimado (hrs)
 :-- | :--: | :--: | :--: | --:
 Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
 Crear el Backend para buscar obras entre un rango de precios | Alejandro | 2 hora 
