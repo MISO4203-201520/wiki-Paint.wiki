@@ -1,5 +1,5 @@
 ## Semana 2
-Tarea | Integrante | Tiempo estimado (hrs) | Tiempo Real (hrs)
+Tarea | Integrante | Tiempo estimado (hrs) 
 :-- | :--: | :--: | :--: | --:
 Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
 Crear el Backend para buscar obras entre un rango de precios | Alejandro | 2 hora 
@@ -8,7 +8,7 @@ Crear el Front End para buscar obras entre un rango de precios | Alejandro | 5 h
 Crear las pruebas para el Backend de buscar obras entre un rango de precios | Alejandro | 3 hora 
 Crear las pruebas para el Servicio de buscar obras entre un rango de precios | Alejandro | 3 hora 
 Documentar los artefactos afectados | Alejandro | 1 hora 
-Revisar la deuda técnica en Sonar y mejorar la calidad del código | Alejandro | 2 horas | 30 min
+Revisar la deuda técnica en Sonar y mejorar la calidad del código | Alejandro | 2 horas 
 Documentar el resultado en la Wiki y YouTrack | Alejandro | 1 hora 
 Crear consulta en ArtworkEntity.java para obtener solamente las obras asociadas a un artista según parámetro | Mauricio | 2 horas 
 Crear método en ArtworkPersistence.java para ejecutar la consulta creada en el entity | Mauricio | 2 horas 
