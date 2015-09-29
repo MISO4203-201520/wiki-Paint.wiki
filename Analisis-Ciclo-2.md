@@ -33,6 +33,14 @@ ID | C2-R3
 **Componentes a modificar** | **Front End:** catalog.tpl.html. **Services:** ArtworkService.java. **Back End:** RemarkEntity.java, RemarkDTO.java, RemarkConverter.java. **Pruebas:** RemarkTest.java.
 **Mockups** |  ![](http://s23.postimg.org/siakubu7v/req3.png)
 
+ID | C2-R4
+:-- | :--: |
+**Requerimiento** | Consultar información básica del artista.
+**Descripción** | Consultar información básica del artista.
+**Componentes a modificar** | **Front End:** artist.ctrl.js, resume.mod.js, app.js. **Services:** ArtistService.java **Back End:** IResumeLogic.java, ResumeLogic.java, ResumePersistence.java, ResumeConverter.java, ResumeDTO.java
+**Mockups** |  ![](http://s2.postimg.org/b4k0btk55/req6.png)
+
+
 ID | C2-R5
 :-- | :--: |
 **Requerimiento** | Registrar hoja de vida.
