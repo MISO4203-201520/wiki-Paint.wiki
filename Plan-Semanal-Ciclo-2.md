@@ -1,5 +1,14 @@
 Tarea | Integrante | Tiempo estimado (hrs)
 :-- | :--: | :--: | :--: | --:
+Lanzamiento | Todos | 6 horas 
+Planeación | Todos | 6 horas 
+Seguimiento | Todos | 6 horas 
+Análisis | Todos | 6 horas 
+Diseño | Todos | 6 horas 
+Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
+Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
+Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
+Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
 Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
 Crear el Backend para buscar obras entre un rango de precios | Alejandro | 2 hora 
 Crear el Servicio para buscar obras entre un rango de precios | Alejandro | 2 hora 
