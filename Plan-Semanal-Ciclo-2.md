@@ -25,3 +25,25 @@ RemarkConverter.java: Agregar métodos para convertir el tipo de usuario entre E
 ArtworkService.java: Agregar el tipo de usuario para invocar la creación de un comentario, validando que sólo el artista dueño de la obra pueda comentar como usuario artista. | Sergio | x horas 
 RemarkTest.java: Agregar pruebas para comentarios. | Sergio | x horas 
 Realizar pruebas funcionales. | Sergio | x horas 
+Persistencia: Crear hoja de vida con getters y setters. | Viviana | 30 minutos
+Back-End: Crear Entidad de hoja de vida con getters y setters.  | Viviana | 30 minutos
+Back-End: Crear DTO de hoja de vida con getters y setters. | Viviana | 30 minutos
+Back-End: Crear Conveter de hoja de vida. | Viviana | 30 minutos
+Back-End: Crear Entidad de Registro de Experiencia con getters y setters. | Viviana | 30 minutos
+Back-End: Crear DTO de Registro de Experiencia con getters y setters | Viviana | 15 minutos
+Back-End: Crear Conveter de Registro de Experiencia. | Viviana | 15 minutos
+Bak-End: Agregar nueva relacion entre artista y hoja de vida. En todos los niveles (DTO, Entidad, Persistencia, Servicio).  | Viviana | 1 hora
+Front-End: Crear servicio REST para la entidad de hoja de vida. | Viviana | 1 hora
+Front-End: Crear modelo de hoja de vida. | Viviana | 20 minutos
+Front-End: Crear vista de edición de hoja de vida. | Viviana | 1 hora
+Front-End: Crear vista de visualización de hoja de vida del artista. | Viviana | 1 hora
+Front-End: Arreglos vista hoja de vida.  | Viviana | 30 minutos
+Front-End: Crear modal de edición de experiencia. | Viviana | 1 hora
+Front-End: Crear servicio para conectar vista con servicio REST de hoja de vida. | Viviana | 30 minutos
+Front-End: Agregar nuevo boton para edición de hoja de vida. | Viviana | 30 minutos
+Test: Realizar pruebas unitarias para hoja de vida. | Viviana | 1 hora
+Test: Realizar pruebas unitarias para registro de experiencia.  | Viviana | 1 hora
+Test: Realizar pruebas funcionales. | Viviana | 1 hora
+Documentación: Documentar en la wiki pruebas funcionales.  | Viviana | 45 minutos
+Planeación: Registrar tareas en Youtrack.  | Viviana | 45 minutos
+Planeación: Registrar tiempos de tareas en Youtrack.   | Viviana | 15 minutos
