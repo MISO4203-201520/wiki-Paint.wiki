@@ -18,6 +18,6 @@
 ###  Mejoramiento
 * En este segundo ciclo existió una mejor organización en la distribución de tareas al realizar un análisis y diseño previo que diera visibilidad a todo el equipo sobre como desarrollar los requerimientos del ciclo.
 
-* Para los siguientes ciclos de desarrollo, debemos pagar la deuda técnica que tiene el proyecto y organizar mejor el proceso de desarrollo mejorar la calidad del producto.
+* Para los siguientes ciclos de desarrollo, debemos pagar la deuda técnica que tiene el proyecto y organizar mejor el proceso de desarrollo con el fin de mejorar la calidad del producto.
 
 
