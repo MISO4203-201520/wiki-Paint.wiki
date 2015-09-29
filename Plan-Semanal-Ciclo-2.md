@@ -1,4 +1,3 @@
-## Semana 2
 Tarea | Integrante | Tiempo estimado (hrs) 
 :-- | :--: | :--: | :--: | --:
 Crear el mockup del requerimiento a desarrollar | Alejandro | 1 hora 
