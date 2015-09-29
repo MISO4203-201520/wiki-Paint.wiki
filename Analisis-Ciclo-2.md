@@ -44,6 +44,5 @@ ID | C2-R6
 :-- | :--: |
 **Requerimiento** | Calificación de Artista.
 **Descripción** | Un comprador dentro del Marketplaces puede hacer calificación de un artista, y dicha calificación se debe almacenar en la base de datos.
-**Componentes a modificar** | **Front End:** artist.ctr.js, artist.svc.js, artist.mod.js, artist.tpl.html
-. **Services:** ArtistService. **Back End:** ArtistEntity, ArtistDTO, ArtistConverter, ArtistLogic. **Pruebas:** ArtistLogicTest, ArtistPersistenceTest, ArtistServiceTest.
+**Componentes a modificar** | **Front End:** artist.ctr.js, artist.svc.js, artist.mod.js, artist.tpl.html. **Services:** ArtistService. **Back End:** ArtistEntity, ArtistDTO, ArtistConverter, ArtistLogic. **Pruebas:** ArtistLogicTest, ArtistPersistenceTest, ArtistServiceTest.
 **Mockups** |  ![](http://s2.postimg.org/kz9rvx9a1/req5.png)
