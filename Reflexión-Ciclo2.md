@@ -8,7 +8,7 @@
 * Existieron dudas técnicas en el transcurso del desarrollo del ciclo que se fueron resolviendo entre los integrantes del grupo.
 
 ###  Proceso
-* El proceso de desarrollo de planeación semanal con la técnica de valor ganado que ayudo a asignar las tareas del ciclo 2 a cada integrante para que todos estén involucrados en el proceso y en el producto.
+* El proceso de desarrollo de planeación semanal con la técnica de valor ganado ayudo a asignar las tareas del ciclo 2 a cada integrante para que todos estén involucrados en el proceso y en el producto.
 
 * Las reuniones realizadas durante el ciclo 2 fueron efectivas en cuanto al entendimiento de las diferentes tareas y para la resolución de dudas técnicas cuando éstas se presentaron.
 
