@@ -7,3 +7,6 @@ Cada uno de los integrantes realizó un análisis y diseño de los requerimiento
 * Componentes a modificar
 * Actividades y Estimación
 * Mockups
+
+:-- | :--: | :--: | :--: | --:
+Leer el enunciado del proyecto | TODOS | 20 min | 30 min
