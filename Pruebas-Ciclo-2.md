@@ -3,9 +3,9 @@
 Ciclo | Fecha Inicio 
 :-- | :--: 
 **Identificador de la prueba** | C2P1
-**Nombre **| Crear hoja de vida de artista
+**Nombre** | Crear hoja de vida de artista
 **Descripción** | El artista una vez logeado en el sistema, debe ir a la opción de la hoja de vida y crear una con la información personal. Posteriormente, debe salvar la información. Se espera que vuelva a entrar para verificar que esta haya quedado correcta. Igualmente, debe agregar un registro de educación y de experiencia.
-Usuario Utilizado | artistaV6
+Usuario | artistaV6
 **Pasos** | 
 Paso 1 | hacer clic en el botón Resume del catalogo.
 Paso 2 | llenar los datos personales del artista.
