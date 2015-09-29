@@ -47,3 +47,15 @@ Test: Realizar pruebas funcionales. | Viviana | 1 hora
 Documentación: Documentar en la wiki pruebas funcionales.  | Viviana | 45 minutos
 Planeación: Registrar tareas en Youtrack.  | Viviana | 45 minutos
 Planeación: Registrar tiempos de tareas en Youtrack.   | Viviana | 15 minutos
+Crear un nuevo atributo llamado “rating”, sus métodos de acceso y su documentación en la clase ArtistEntity, en la clase ArtistDTO y agregar su referencia en artist.mod.js  | Luis | 2 horas
+Ajustar los métodos de conversión entre ArtistEntity y ArtistDTO en la clase ArtistConverter, ajustar la documentación por su modificación  | Luis | 1 hora
+Crear un nuevo método en la clase ArtistService para el hacer la calificación del artista.  | Luis | 2 horas
+Ajustar el template artist.tpl.html para incluir la calificación del artista, mediante estrellas que muestre el rating del artista, además de un modal donde el comprador pueda calificar al artista. | Luis | 3 horas
+Crear un método en la clase ArtistLogic para el calculo del rating del artista. | Luis | 2 horas
+Ajustar el controlador de artist.ctr.js para la el cálculo de realizar la calificación del artista mediante el modal. | Luis | 2 horas
+Agregar al artist.srv.js la calificación realizada por un comprador hecha en el modal. | Luis | 2 horas
+Agregar en  ArtistLogicTest la prueba correspondiente a la calificación del artista.  | Luis | 2 horas
+Agregar en ArtistPersistenceTest la prueba correspondiente a la calificación del artista.  | Luis | 2 horas
+Agregar en ArtistaServiceTest la prueba correspondiente a la calificación de artista  | Luis | 3 horas
+Diseñar y aplicar las pruebas funcionales correspondiente a la calificación de la artista, y documentar el resultado en la Wiki | Luis | 2 horas
+Solución de Issue  | Luis | 4 horas
