@@ -1,4 +1,4 @@
-# Pruebas Funcaionales
+# Pruebas Funcionales
 ## Registrar Hoja de Vida
 Ciclo | Fecha Inicio 
 :-- | :--: 
