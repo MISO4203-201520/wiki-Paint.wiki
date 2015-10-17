@@ -1,3 +1,4 @@
+![](https://dl.dropboxusercontent.com/u/37766465/Paint_logo.PNG)
 
 ## Integrantes:
 
