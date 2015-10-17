@@ -52,7 +52,5 @@ ID | C3-R6
 :-- | :--: |
 **Requerimiento** | Calificación de Obras.
 **Descripción** | Un comprador dentro del Marketplaces puede hacer calificar una obra de un artista, y dicha calificación se debe almacenar en la base de datos.
-**Componentes a modificar** | **Front End:** artwork.mod.js, artwork.svc.js, catalog.ctrl.js, catalog.tpl.html. **Services:** ArtworkService.java. **Back End:** IArtworkLogic.java, ArtworkLogic.java, ArtworkPersistence.java, ArtworkEntity.java, ArtworkConverter.java, ArtworkRatingEntity.java(Nuevo),, ArtworkRatingPersistence.java(Nuevo)
-,ArtworkRatingConverter.java(Nuevo), IArtworkRatingLogic.java(Nuevo), ArtworkRatingLogic.java(Nuevo). **Pruebas:** 
-ArtworkLogicTest.java, ArtworkPersistenceTest.java, ArtworkServiceTest.java, ArtworkRatingLogicTest.java(Nuevo), ArtworkRatingPersistenceTest.java(Nuevo).
+**Componentes a modificar** | **Front End:** artwork.mod.js, artwork.svc.js, catalog.ctrl.js, catalog.tpl.html. **Services:** ArtworkService.java. **Back End:** IArtworkLogic.java, ArtworkLogic.java, ArtworkPersistence.java,ArtworkEntity.java, ArtworkConverter.java, ArtworkRatingEntity.java(Nuevo),ArtworkRatingPersistence.java(Nuevo),ArtworkRatingConverter.java(Nuevo),IArtworkRatingLogic.java(Nuevo), ArtworkRatingLogic.java(Nuevo). **Pruebas:** ArtworkLogicTest.java,ArtworkPersistenceTest.java, ArtworkServiceTest.java, ArtworkRatingLogicTest.java(Nuevo),ArtworkRatingPersistenceTest.java(Nuevo).
 **Mockups** |  ![](http://s21.postimg.org/6csrt3r9j/req6.png)
