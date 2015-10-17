@@ -10,7 +10,6 @@
 ## Estrategia
 * [[Estimación tamaño y esfuerzo para el ciclo 3|Estimación tamaño y esfuerzo para el ciclo 3]]
 * [[Alcance del ciclo 3 y 4|Alcance del ciclo 3 y 4]]
-* [[Milestones para cada semana|Milestones para cada semana]]
 * [[Desarrollo de las pruebas|Desarrollo de las pruebas]]
 
 ## Planeación y Seguimiento
