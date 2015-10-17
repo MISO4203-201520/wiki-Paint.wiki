@@ -26,5 +26,4 @@
 * [[Deuda Técnica|Deuda Técnica]]
 
 ## Conclusión
-* [[Reflexión|Reflexión Ciclo3]]
-* [[Cierre|Cierre Ciclo 3]]
+* [[Conclusión, Reflexión y Cierre|Conclusión, Reflexión y Cierre]]
