@@ -22,6 +22,9 @@
 ## Análisis y Diseño
 * [[Análisis y Diseño|Analisis Ciclo 3]]
 
+## Deuda Técnica
+* [[Deuda Técnica|Deuda Técnica]]
+
 ## Conclusión
 * [[Reflexión|Reflexión Ciclo3]]
 * [[Cierre|Cierre Ciclo 3]]
