@@ -13,5 +13,5 @@ EL grupo decidió reestructurar los roles para el ciclo 3 de la siguiente manera
 
 ## Riesgos:
 
-* **Adaptación de los viejos integrantes a los horarios, manera de trabajar y habilidades de los nuevos integrantes.
-* **Adaptación de los nuevos integrantes al grupo, a los procesos y al producto.
+* Adaptación de los viejos integrantes a los horarios, manera de trabajar y habilidades de los nuevos integrantes.
+* Adaptación de los nuevos integrantes al grupo, a los procesos y al producto.
