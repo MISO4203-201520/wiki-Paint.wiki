@@ -16,9 +16,6 @@
 * [[Planeación YouTrack|Planeación YouTrack]]
 * [[Seguimiento Valor Ganado|Seguimiento Valor Ganado]]
 
-## Pruebas 
-* [[Pruebas Funcionales|Pruebas Ciclo 3]]
-
 ## Análisis y Diseño
 * [[Análisis y Diseño|Analisis Ciclo 3]]
 
