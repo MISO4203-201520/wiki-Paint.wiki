@@ -13,3 +13,7 @@ Comparando el valo real con el valor planeado, existe un error de estimación de
 En el siguiente enlace se puede ver en detalle el seguimiento con valor ganado:
 
 [Seguimiento con Valor Ganado](https://docs.google.com/spreadsheets/d/16lDrCYlr4-sSuOEQ2NLPSlCCRqvfOngNxGOX_J60nM0/edit?usp=sharing)
+
+# Productividad del equipo
+
+![Burndown](http://s8.postimg.org/cht8tzgz9/burnd.png)
