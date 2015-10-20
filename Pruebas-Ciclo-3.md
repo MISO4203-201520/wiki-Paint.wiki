@@ -18,3 +18,21 @@ Paso 6 | Presionar la opción **Save Entry**
 Paso 1 | Ingresar a la hoja de vida del artista.
 Paso 2 | Seleccionar la opción **Artist Blog/view**
 Paso 3 | Se listarán las entradas del artista.
+
+
+
+## Calificación de Obras de Arte
+Ciclo | 3
+:-- | :--: 
+**Identificador de la prueba** | C3-R6
+**Nombre** | Calificar Obra de Arte
+**Descripción** | Un cliente registrado en el marketplace puede calificar una obra de arte que se encuentre en el catalogo de la tienda.
+Usuario | lf.mendivelso10
+**Pasos** | **Creación de una entrada**
+Paso 1 | Autenticarse como Cliente.
+Paso 2 | Pulsar la opción **Rate** de alguna de las obras de artes presentadas en el catalgo.
+Paso 3 | Se mostrará una ventana modal con la referencia de la obra de arte y un selector de estrellas.
+Paso 4 | Seleccionar la cantidad de estrellas a calificar para la obra de arte.
+Paso 5 | Se pulsa la opción **Send** para enviar la calificación.
+Paso 6 | Se mostrará una mensaje de confirmación de la calificación.
+**Comentarios** | Al terminar el usuario regresará al catalogo y solo cuando actualice la vista, se cargará la calificación. Además, si intenta calificar varias veces, el sistema solo registrará un única vez. 
