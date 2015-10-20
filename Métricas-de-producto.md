@@ -50,3 +50,9 @@ C4-R2 | Pendiente
 C4-R3 | Pendiente
 C4-R4 | Pendiente
 C4-R5 | Pendiente
+
+# Pruebas
+
+El cubrimiento de pruebas del producto lo podemos observar en la siguiente imagen:
+
+![](http://s11.postimg.org/pknq0zqn7/pruebas.png)
