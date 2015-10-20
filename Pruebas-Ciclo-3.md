@@ -20,7 +20,7 @@ Paso 2 | Seleccionar la opción **Artist Blog/view**
 Paso 3 | Se listarán las entradas del artista.
 
 
-
+## Búsqueda por artista
 Ciclo | 3
 :-- | :--: 
 **Identificador de la prueba** | C3-R5
