@@ -1,5 +1,9 @@
 Las líneas de código totales para el ciclo 3 fueron las siguiente:
 
+Front-End | Services | Back-end
+:-- | :--: | :--: | --:
+3233 LOC | 842 LOC  | 2634 LOC
+
 
 Las líneas de código por requerimiento fueron las siguientes:
 
