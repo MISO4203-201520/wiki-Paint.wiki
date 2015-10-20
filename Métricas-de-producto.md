@@ -23,7 +23,7 @@ El detalle del tamaño de líneas de código por requerimiento se puede ver en e
 
 # Requerimientos
 
-Del total de requerimientos planeados por el grupo, hasta el momento se han completado el 78.26% de ellos. En la siguiente tabla podemos observar el estado de cada uno de los requerimientos:
+Del total de requerimientos planeados por el grupo, hasta el momento se han completado el **78.26%** de ellos. En la siguiente tabla podemos observar el estado de cada uno de los requerimientos:
 
 ID Requerimiento | Estado 
 :-- | :--: | :--: | --:
