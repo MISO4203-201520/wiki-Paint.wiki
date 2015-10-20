@@ -1,6 +1,6 @@
 # Líneas de Código
 
-Las líneas de código totales para el ciclo 3 fueron las siguiente:
+Las líneas de código totales para el ciclo 3 fueron las siguientes:
 
 Front-End | Services | Back-End
 :-- | :--: | :--: | --:
