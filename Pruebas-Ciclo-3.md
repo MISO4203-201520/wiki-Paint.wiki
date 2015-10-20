@@ -36,4 +36,4 @@ Paso 4 | Seleccionar la cantidad de estrellas a calificar para la obra de arte.
 Paso 5 | Se pulsa la opción **Send** para enviar la calificación.
 Paso 6 | Se mostrará una mensaje de confirmación de la calificación.
 **Condiciones** | Al terminar el usuario regresará al catalogo y solo cuando actualice la vista, se cargará la calificación. Además, si intenta calificar varias veces, el sistema solo registrará un única vez. 
-**Resultado** | La pruebas es aceptada, cumple con toda los pasos y condiciones dispuestas. 
+**Resultado** | La prueba es aceptada, cumple con toda los pasos y condiciones dispuestas. 
