@@ -28,7 +28,7 @@ Ciclo | 3
 **Nombre** | Calificar Obra de Arte
 **Descripción** | Un cliente registrado en el marketplace puede calificar una obra de arte que se encuentre en el catalogo de la tienda.
 Usuario | lf.mendivelso10
-**Pasos** | **Creación de una entrada**
+**Pasos** | **Calificar una Obra**
 Paso 1 | Autenticarse como Cliente.
 Paso 2 | Pulsar la opción **Rate** de alguna de las obras de artes presentadas en el catalgo.
 Paso 3 | Se mostrará una ventana modal con la referencia de la obra de arte y un selector de estrellas.
