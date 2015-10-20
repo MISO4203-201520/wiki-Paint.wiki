@@ -11,7 +11,7 @@ Cada uno de los integrantes realizó un análisis y diseño de los requerimiento
 
 ID | C3-R1
 :-- | :--: |
-**Requerimiento** | Debe permitir en el formulario varios medios de pago: tarjeta débito, crédito, PSE y paypal. Debe dar feedback al usuario: un mensaje sobre el resultado del pago (simulando que el pago se hizo).
+**Requerimiento** | Formulario de pago.
 **Descripción** | Debe permitir en el formulario varios medios de pago: tarjeta débito, crédito, PSE y paypal. Debe dar feedback al usuario: un mensaje sobre el resultado del pago (simulando que el pago se hizo).
 **Componentes a modificar** | **Front End:** Payment.svc.js, Payment.mod.js, Payment.ctrl.js, Pay.tpl.html. **Services:** PaymentService.java. **Back End:** PaymentEntity.java, PaymentPersistence.java, PaymentTypeEnum.java, PaymentLogic.java, PaymentConverter.java.
 **Mockups** |  
