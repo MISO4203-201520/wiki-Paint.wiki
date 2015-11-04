@@ -17,6 +17,7 @@
 
 ## Análisis y Diseño
 * [[Análisis y Diseño|Analisis Ciclo 3]]
+* [[Control de Cambios|Control de Cambios]]
 
 ## Deuda Técnica
 * [[Deuda Técnica|Deuda Técnica]]
