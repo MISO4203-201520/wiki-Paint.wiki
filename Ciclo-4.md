@@ -4,6 +4,10 @@
 
 * [[Objetivos y Métricas|Objetivos y Métricas]]
 
+## Planeación
+
+* [[Planeación YouTrack|Planeación YouTrack]]
+
 ## Estrategia
 
 * [[Planeación|Planeación]]
