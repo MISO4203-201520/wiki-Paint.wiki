@@ -6,7 +6,7 @@
 
 ## Planeación
 
-* [[Planeación YouTrack|Planeación YouTrack]]
+* [[Planeación YouTrack Ciclo 4 |Planeación YouTrack Ciclo 4]]
 
 ## Estrategia
 
@@ -31,7 +31,7 @@
 
 
 ## Deuda Técnica
-* [[Deuda Técnica ciclo 4|Deuda Técnica ciclo 4]]
+* [[Deuda Técnica Ciclo 4|Deuda Técnica Ciclo 4]]
 
 ## Conclusión
 
