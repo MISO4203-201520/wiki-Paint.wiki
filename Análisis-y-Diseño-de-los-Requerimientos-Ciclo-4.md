@@ -15,4 +15,4 @@ El análisis de cada uno de los requerimientos se puede ver en los siguientes en
 * [C4-R4 Buscar por formato de visualización](https://docs.google.com/document/d/1FQ9KVSmVZWB2SvtL6ltmgzetyxJOta7DarCga9b7Qp4/edit?usp=sharing)
 * [C4-R5 Buscar artistas según rango de calificación](https://docs.google.com/document/d/17Puuh2vEioW5h_rZWdcJqENtHg9VWn3GQYyKKOadZXc/edit?usp=sharing)
 * [C4-R6 Lista de deseos](https://docs.google.com/document/d/10bdbxqHHAZpWL3AW6wPRdS8sPGpZSco5uXJ81J63bg0/edit?usp=sharing)
-* [Exhibiciones](https://docs.google.com/document/d/1VbIWkGfey3iQl9rAVRVyNPtm38mv5uFRAAN4aMakhjA/edit?usp=sharing)
+* [C4-R7 Exhibiciones](https://docs.google.com/document/d/1VbIWkGfey3iQl9rAVRVyNPtm38mv5uFRAAN4aMakhjA/edit?usp=sharing)
