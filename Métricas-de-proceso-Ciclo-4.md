@@ -12,6 +12,6 @@ Comparando el valo real con el valor planeado, existe un error de estimación de
 
 El detalle de la planeación con valor ganado lo podemos ver en el siguiente enlace:
 
-[Planeación con Valor Ganado](https://docs.google.com/spreadsheets/d/1p67LETO4-fTIogxkZCsEkHTols2VUUcUaJlPsJQ5DhM/edit?usp=sharing
+[Planeación con Valor Ganado](https://docs.google.com/spreadsheets/d/1p67LETO4-fTIogxkZCsEkHTols2VUUcUaJlPsJQ5DhM/edit?usp=sharing)
 
 # Productividad del equipo
