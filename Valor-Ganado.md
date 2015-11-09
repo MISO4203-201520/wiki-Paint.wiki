@@ -1,4 +1,4 @@
-# Valor Ganado
+A continuación podemos observar la planeación global:
 
 ![Planeación Global](http://s9.postimg.org/v4xg3hqr3/global_ganado.png)
 
