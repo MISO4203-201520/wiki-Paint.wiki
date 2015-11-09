@@ -11,3 +11,5 @@ El detalle de la planeación con valor ganado lo podemos ver en el siguiente enl
 [Planeación con Valor Ganado](https://docs.google.com/spreadsheets/d/1p67LETO4-fTIogxkZCsEkHTols2VUUcUaJlPsJQ5DhM/edit?usp=sharing)
 
 # Productividad del equipo
+
+![Productividad](http://s2.postimg.org/xwn70oci1/productividad.png)
