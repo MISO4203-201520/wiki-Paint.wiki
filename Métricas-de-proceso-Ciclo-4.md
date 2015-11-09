@@ -14,7 +14,7 @@ La planeación global del valor ganado la podemos ver a continuación:
 
 ![Costo Real](http://s29.postimg.org/tmoc1to13/costo_real.png)
 
-Comparando el valor real con el valor planeado, existe un error de estimación de **TODO**
+Comparando el valor real con el valor planeado, existe un error de estimación de **1.37%**
 
 El detalle de la planeación con valor ganado lo podemos ver en el siguiente enlace:
 
