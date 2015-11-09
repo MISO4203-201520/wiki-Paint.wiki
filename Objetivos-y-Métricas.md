@@ -1,4 +1,4 @@
-* Entender de los requerimientos a desarrollar del ciclo 3. 
+* Entender de los requerimientos a desarrollar del ciclo 4. 
 **Métrica:** (Número de requerimientos analizados / Número  de requerimientos del ciclo)
 
 * Generar un incremento funcional del producto. 
