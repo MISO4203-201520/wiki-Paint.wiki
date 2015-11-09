@@ -2,6 +2,9 @@
 
 La planeación global del valor ganado la podemos ver a continuación:
 
+![Planeación Global](http://s9.postimg.org/v4xg3hqr3/global_ganado.png)
+
+
 ## Valor Planeado
 
 ![Costo Planeado](http://s15.postimg.org/48so3ym7f/costo_planeado.png)
