@@ -26,7 +26,7 @@
 
 * [[Encuestas evaluación de pares|Encuestas evaluación de pares]]
 * [[Análisis resultados de la encuestas|Análisis resultados de la encuestas]]
-* [[Métricas de producto|Métricas de producto]]
-* [[Métricas de proceso|Métricas de proceso]]
+* [[Métricas de producto Ciclo 4|Métricas de producto Ciclo 4]]
+* [[Métricas de proceso Ciclo 4|Métricas de proceso Ciclo 4]]
 * [[Reflexión estrella de mar individual y grupal|Reflexión estrella de mar individual y grupal]]
 * [[Lecciones aprendidas y aspectos a mejorar|Lecciones aprendidas y aspectos a mejorar]]
