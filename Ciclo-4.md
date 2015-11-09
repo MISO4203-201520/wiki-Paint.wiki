@@ -20,7 +20,7 @@
 
 * [[Contrucción de Pruebas|Contrucción de Pruebas]]
 
-## Planeación y Seguimiento
+## Seguimiento
 
 * [[Valor Ganado|Valor Ganado]]
 * [[Productividad|Productividad]]
