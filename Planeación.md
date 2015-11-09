@@ -2,7 +2,7 @@
 
 El equipo decidió incluir los siguientes requerimientos para el ciclo 4:
 
-ID | Requerimiento
+ID del Requerimiento | Descripción
 :-- | :--: |
 **C4-R1** | Busqueda por calificación de obras: El Marketplace debe ofrecer al comprador un servicio de busqueda por la calificación asignada por los comprados a las obras.
 **C4-R2** | Consulta de blog: Consulta del blog del artista con publicaciones y comentarios relacionados a su trabajo.
