@@ -25,6 +25,10 @@
 * [[Valor Ganado|Valor Ganado]]
 * [[Productividad|Productividad]]
 
+
+## Deuda Técnica
+* [[Deuda Técnica ciclo 4|Deuda Técnica ciclo 4]]
+
 ## Conclusión
 
 * [[Encuestas evaluación de pares|Encuestas evaluación de pares]]
