@@ -2,7 +2,14 @@
 
 La planeación global del valor ganado la podemos ver a continuación:
 
+## Valor Planeado
+
 ![Costo Planeado](http://s15.postimg.org/48so3ym7f/costo_planeado.png)
+
+
+## Valor Planeado vs Valor Ganado
+
+![Costo Real](http://s29.postimg.org/tmoc1to13/costo_real.png)
 
 Comparando el valor real con el valor planeado, existe un error de estimación de **TODO**
 
