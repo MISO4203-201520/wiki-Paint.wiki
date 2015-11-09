@@ -17,3 +17,42 @@ Capa | R1 (Búsqueda por calificación de obras) | R2 (Consulta de blog) | R3 (B
 El detalle del tamaño de líneas de código por requerimiento se puede ver en el siguiente enlace:
 
 [Tamaño de Líneas de Código](https://docs.google.com/spreadsheets/d/1vTgMd8GmE1ikI4gW8DYVDJcqTkIplugCNdQRc5B1XgU/edit?usp=sharing)
+
+# Requerimientos
+
+Del total de requerimientos planeados por el grupo, se completaron el **100.00%** de ellos. En la siguiente tabla podemos observar el estado de cada uno de los requerimientos:
+
+ID Requerimiento | Estado 
+:-- | :--: | :--: | --:
+C1-R1 | OK
+C1-R2 | OK
+C1-R3 | OK
+C1-R4 | OK
+C1-R5 | OK
+C1-R6 | OK
+C2-R1 | OK
+C2-R2 | OK
+C2-R3 | OK
+C2-R4 | OK
+C2-R5 | OK
+C2-R6 | OK
+C3-R1 | OK
+C3-R2 | OK
+C3-R3 | OK
+C3-R4 | OK
+C3-R5 | OK
+C3-R6 | OK
+C4-R1 | OK
+C4-R2 | OK
+C4-R3 | OK
+C4-R4 | OK
+C4-R5 | OK
+C4-R6 | OK
+C4-R7 | OK
+
+# Pruebas
+
+El cubrimiento de pruebas del producto lo podemos observar en la siguiente imagen:
+
+# Costos de Calidad
+
