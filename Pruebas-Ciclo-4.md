@@ -95,7 +95,7 @@ Paso 3 | Seleccionar la opción de búsqueda de obras entre rango de calificaci�
 Paso 4 | Indicar un rango inferior y uno superior de calificación entre 1 y 5.
 Paso 5 | Hacer click en el botón de buscar.
 Paso 6 | Esperar que el sistema muestre por pantalla las obras entre ese rango de calificación.
-**Resultado** | Se efectuó la búsqueda indicado un rango entre 3 y 5. El sistema mostró por pantalla las obras de arte entre 3 y 5 da califiación incluyendo estos valores.
+**Resultado** | Se efectuó la búsqueda indicado un rango entre 3 y 5. El sistema mostró por pantalla las obras de arte entre 3 y 5 de calificación incluyendo estos valores.
 
 ## Búsqueda de artistas por calificación
 Ciclo | 4
@@ -111,4 +111,4 @@ Paso 3 | Seleccionar la opción de búsqueda de artistas entre rango de califica
 Paso 4 | Indicar un rango inferior y uno superior de calificación entre 1 y 5.
 Paso 5 | Hacer click en el botón de buscar.
 Paso 6 | Esperar que el sistema muestre por pantalla los artistas entre ese rango de calificación.
-**Resultado** | Se efectuó la búsqueda indicado un rango entre 3 y 5. El sistema mostró por pantalla los artistas que tienen entre 3 y 5 de califiación incluyendo estos valores. Uno puede hacer click en un artista y ver el perfil detallado de cada uno de ellos.
+**Resultado** | Se efectuó la búsqueda indicado un rango entre 3 y 5. El sistema mostró por pantalla los artistas que tienen entre 3 y 5 de calificación incluyendo estos valores. Uno puede hacer click en un artista y ver el perfil detallado de cada uno de ellos.
