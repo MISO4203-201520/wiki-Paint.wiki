@@ -45,3 +45,5 @@
 * [[Métricas de proceso Ciclo 4|Métricas de proceso Ciclo 4]]
 * [[Reflexión estrella de mar Ciclo 4|Reflexión estrella de mar Ciclo 4]]
 * [[Presentación Ciclo 4|Presentación Ciclo 4]]
+
+#### Para mayor información, vease la repositorio de documentos del Ciclo 4: [Link Repositorio](https://drive.google.com/folderview?id=0B8_7nkhvZ7qWRTM2MXNuLVgzOTQ&usp=sharing)
