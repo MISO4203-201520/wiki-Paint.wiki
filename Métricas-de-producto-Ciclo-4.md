@@ -56,3 +56,4 @@ El cubrimiento de pruebas del producto lo podemos observar en la siguiente image
 
 # Costos de Calidad
 
+![Costo de Calidad](http://s21.postimg.org/6uxm71z8n/costo_calidad_grafica.png)
