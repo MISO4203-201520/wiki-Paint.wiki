@@ -30,3 +30,19 @@ Paso 5 | Seleccionar el botón de búsqueda por formato de obra.
 Paso 6 | Ingresar el formato de obra a buscar (photo o youtube) y hacer clic en search.
 Paso 7 | Se despliegan las obras de arte que tienen el formato de obra de la búsqueda.
 **Resultado** | Se efectuó la búsqueda usando la palabra clave "photo". Se retornó la obra creada previamente con el Galery Item con formato de obra photo. Al buscar usando cualquier otra palabra clave, no se encuentra obra de arte alguna.
+
+## Agregar Exhibiciones
+Ciclo | 4
+:-- | :--: 
+**Identificador de la prueba** | C4-R7
+**Nombre** | Agregar Exhibiciones
+**Descripción** | Un artista debe estar en la capacidad de agregar a su hoja de vida, la información de las exhibiciones en las que ha participado y sus reconocimientos.
+Usuario | lf.mendivelso10
+**Pasos** | **Agregar Obra de Arte**
+Paso 1 | Ingresar al Marketplace con usuario artista.
+Paso 2 | Ingresar a la hoja de Vida del artista desde el Navegation Bar.
+Paso 3 | Dirigirse a la Exhibition y pulsar el boton "Add".
+Paso 4 | Llenar el formulario con la información de una Exhibición de prueba.
+Paso 5 | Pulsar la opción "Save" para Agregar la exhibición en la hoja de vida del artista.
+Paso 6 | Esperar confirmación y ver la tabla de exhibiciones de mi hoja de vida.
+**Resultado** | Se efectuo la prueba y el resultado fue el correcto, se registro una exhibición en la hoja de vida del artista.
