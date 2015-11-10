@@ -24,6 +24,10 @@
 
 * [[Contrucción de Pruebas|Contrucción de Pruebas]]
 
+## Pruebas de aceptación
+
+* [[ Pruebas de aceptación | Pruebas de aceptación ]]
+
 ## Seguimiento
 
 * [[Valor Ganado|Valor Ganado]]
