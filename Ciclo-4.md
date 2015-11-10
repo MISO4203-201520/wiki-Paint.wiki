@@ -44,5 +44,4 @@
 * [[Métricas de producto Ciclo 4|Métricas de producto Ciclo 4]]
 * [[Métricas de proceso Ciclo 4|Métricas de proceso Ciclo 4]]
 * [[Reflexión estrella de mar Ciclo 4|Reflexión estrella de mar Ciclo 4]]
-* [[Lecciones aprendidas y aspectos a mejorar|Lecciones aprendidas y aspectos a mejorar]]
 * [[Presentación Ciclo 4|Presentación Ciclo 4]]
