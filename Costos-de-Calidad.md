@@ -8,4 +8,4 @@
 
 ### Conformidad vs No Conformidad
 
-![Comparación](http://s13.postimg.org/8599kr11z/costo_calidad.png)
+![Costo de Calidad](http://s21.postimg.org/6uxm71z8n/costo_calidad_grafica.png)
