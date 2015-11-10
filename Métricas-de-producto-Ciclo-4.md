@@ -1,12 +1,17 @@
 
-# Pruebas
+### Pruebas
 
 El cubrimiento de pruebas del producto lo podemos observar en la siguiente imagen:
 
 ![Pruebas](http://s17.postimg.org/vb372b8pr/pruebas.png)
 
+### Deuda Técnica
 
-# Líneas de Código
+![Deuda técnica](http://s18.postimg.org/p4lkq8ocp/grafica_sonar.png)
+
+![Deuda Técnica](http://s28.postimg.org/91lis07f1/deuda_tecnica.png)
+
+### Líneas de Código
 
 Las líneas de código totales para el ciclo 4 fueron las siguientes:
 
