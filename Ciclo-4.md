@@ -24,9 +24,9 @@
 
 * [[Contrucción de Pruebas|Contrucción de Pruebas]]
 
-## Pruebas de aceptación
+## Pruebas ciclo 4
 
-* [[ Pruebas de aceptación | Pruebas de aceptación ]]
+* [[ Pruebas ciclo 4 | Pruebas ciclo 4 ]]
 
 ## Seguimiento
 
