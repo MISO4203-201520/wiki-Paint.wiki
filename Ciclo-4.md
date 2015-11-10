@@ -24,9 +24,9 @@
 
 * [[Contrucción de Pruebas|Contrucción de Pruebas]]
 
-## Pruebas ciclo 4
+## Pruebas Ciclo 4
 
-* [[ Pruebas ciclo 4 | Pruebas ciclo 4 ]]
+* [[ Pruebas Ciclo 4 | Pruebas Ciclo 4 ]]
 
 ## Seguimiento
 
