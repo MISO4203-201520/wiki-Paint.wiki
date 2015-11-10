@@ -46,3 +46,37 @@ Paso 4 | Llenar el formulario con la información de una Exhibición de prueba.
 Paso 5 | Pulsar la opción "Save" para Agregar la exhibición en la hoja de vida del artista.
 Paso 6 | Esperar confirmación y ver la tabla de exhibiciones de mi hoja de vida.
 **Resultado** | Se efectuo la prueba y el resultado fue el correcto, se registro una exhibición en la hoja de vida del artista.
+
+## Consulta/Búsqueda de Blog
+Ciclo | 4
+:-- | :--: 
+**Identificador de la prueba** | C4-R2
+**Nombre** | Consulta/Búsqueda Blog
+**Descripción** |Consulta del blog del artista
+Usuario | jh.rubiano10
+**Pasos** | **Consulta/Búsqueda Blog**
+Paso 1 | Ingresar al Marketplace como artista o como cliente.
+Paso 2 | Ingresar a la hoja de Vida del artista a través de la descripción de la obra.
+Paso 3 | Dirigirse a la sección Blog y presionar view
+Paso 4 | Se desplegará el título de las entradas de cada uno de los Blog.
+Paso 5 | En la parte superior izquierda establecer el parámetro de Búsqueda.
+Paso 6 | Se mostrará las entradas de Blog que cumplan con el criterio establecido.
+**Resultado** | Se evidencia que se muestran las entradas de Blog que cumplen con el criterio establecido.
+
+## Comentarios Blog
+Ciclo | 4
+:-- | :--: 
+**Identificador de la prueba** | C4-R2
+**Nombre** | Comentarios Blog
+**Descripción** |Comentarios a la entradas de Blog del Artista.
+Usuario | jh.rubiano10
+**Pasos** | **Comentarios Blog**
+Paso 1 | Ingresar al Marketplace como artista o como cliente.
+Paso 2 | Ingresar a la hoja de Vida del artista a través de la descripción de la obra.
+Paso 3 | Dirigirse a la sección Blog y presionar view
+Paso 4 | Se desplegará el título de las entradas de cada uno de los Blog.
+Paso 5 | Seleccionar la entrada de Blog que se quiere ver.
+Paso 6 | En la parte inferior se mostrará una caja de texto donde el usuario podrá establecer su comentario.
+Paso 7 | Presionar el Botón Save Comment
+Paso 8 | Se mostrará el comentario junto con los comentarios que se habían establecido previamente.
+**Resultado** | Se realizó la prueba, realizando varios comentarios en diferentes entradas de Blog, se evidenció que cada comentario se guardaba relacionado al Blog.
