@@ -13,4 +13,4 @@ Paso 3 | Dirigirse al botón de búsquedas avanzadas y hacer clic.
 Paso 4 | Seleccionar el botón de búsqueda por tipo de obra.
 Paso 5 | Ingresar el tipo de obra a buscar y hacer clic en search.
 Paso 6 | Se despliegan las obras de arte que tienen el tipo de obra de la búsqueda.
-**Resultado** | Se efectuó la búsqueda usando la palabra clave "painting". Se retornó la obra creada previamente con el tipo de obra painting.
+**Resultado** | Se efectuó la búsqueda usando la palabra clave "painting". Se retornó la obra creada previamente con el tipo de obra painting. Al buscar usando cualquier otra palabra clave, no se encuentra obra de arte alguna.
