@@ -1,3 +1,11 @@
+
+# Pruebas
+
+El cubrimiento de pruebas del producto lo podemos observar en la siguiente imagen:
+
+![Pruebas](http://s17.postimg.org/vb372b8pr/pruebas.png)
+
+
 # Líneas de Código
 
 Las líneas de código totales para el ciclo 4 fueron las siguientes:
@@ -49,10 +57,6 @@ C4-R4 | OK
 C4-R5 | OK
 C4-R6 | OK
 C4-R7 | OK
-
-# Pruebas
-
-El cubrimiento de pruebas del producto lo podemos observar en la siguiente imagen:
 
 # Costos de Calidad
 
