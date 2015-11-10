@@ -31,7 +31,7 @@ El detalle del tamaño de líneas de código por requerimiento se puede ver en e
 
 [Tamaño de Líneas de Código](https://docs.google.com/spreadsheets/d/1vTgMd8GmE1ikI4gW8DYVDJcqTkIplugCNdQRc5B1XgU/edit?usp=sharing)
 
-# Requerimientos
+### Requerimientos
 
 Del total de requerimientos planeados por el grupo, se completaron el **100.00%** de ellos. En la siguiente tabla podemos observar el estado de cada uno de los requerimientos:
 
@@ -63,6 +63,6 @@ C4-R5 | OK
 C4-R6 | OK
 C4-R7 | OK
 
-# Costos de Calidad
+### Costos de Calidad
 
 ![Costo de Calidad](http://s21.postimg.org/6uxm71z8n/costo_calidad_grafica.png)
