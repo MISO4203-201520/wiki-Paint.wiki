@@ -14,3 +14,19 @@ Paso 4 | Seleccionar el botón de búsqueda por tipo de obra.
 Paso 5 | Ingresar el tipo de obra a buscar y hacer clic en search.
 Paso 6 | Se despliegan las obras de arte que tienen el tipo de obra de la búsqueda.
 **Resultado** | Se efectuó la búsqueda usando la palabra clave "painting". Se retornó la obra creada previamente con el tipo de obra painting. Al buscar usando cualquier otra palabra clave, no se encuentra obra de arte alguna.
+## Búsqueda por formato de obra
+Ciclo | 4
+:-- | :--: 
+**Identificador de la prueba** | C4-R4
+**Nombre** | Búsqueda por formato de obra
+**Descripción** | El Marketplace debe ofrecer al comprador un servicio de búsqueda por formato de obra (photo o youtube).
+Usuario | jdgarcia1381
+**Pasos** | **Buscar obras por formato de obra**
+Paso 1 | Ingresar al Marketplace con usuario artista.
+Paso 2 | Crear una nueva obra, especificando los datos necesarios (nombres, estilo, tipo, etc.).
+Paso 3 | Crear un nuevo Galery Item en la parte inferior del formulario (relación Maestro-Detalle) y especificar el tipo (photo o youtube) y el respectivo link.
+Paso 4 | Dirigirse al botón de búsquedas avanzadas y hacer clic.
+Paso 5 | Seleccionar el botón de búsqueda por formato de obra.
+Paso 6 | Ingresar el formato de obra a buscar (photo o youtube) y hacer clic en search.
+Paso 7 | Se despliegan las obras de arte que tienen el formato de obra de la búsqueda.
+**Resultado** | Se efectuó la búsqueda usando la palabra clave "photo". Se retornó la obra creada previamente con el Galery Item con formato de obra photo. Al buscar usando cualquier otra palabra clave, no se encuentra obra de arte alguna.
