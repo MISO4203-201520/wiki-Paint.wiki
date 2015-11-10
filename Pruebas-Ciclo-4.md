@@ -1,16 +1,16 @@
 # Pruebas funcionales
-## Búsqueda por artista
+## Búsqueda por tipo de obra
 Ciclo | 4
 :-- | :--: 
 **Identificador de la prueba** | C4-R3
 **Nombre** | Búsqueda por tipo de obra
-**Descripción** | Un cliente puede buscar artistas por nombre en el Marketplace.
+**Descripción** | El Marketplace debe ofrecer al comprador un servicio de búsqueda por tipo de obra (pintura, escultura, fotografía, etc.).
 Usuario | se-busto
-**Pasos** | **Buscar artistas**
-Paso 1 | Dirigirse al botón de búsquedas avanzadas y hacer clic.
-Paso 2 | Seleccionar el botón de búsqueda por artista.
-Paso 3 | Ingresar el nombre del artista a buscar y hacer clic en search.
-Paso 4 | Se despliega un listado numerado con los nombres de los artistas encontrados.
-Paso 5 | Hacer clic sobre el nombre de algún artista encontrado.
-Paso 6 | Se despliega la hoja de vida del artista, en la cual se encuentran los enlaces a sus obras y blog.
-**Resultado** | Se efectuó la búsqueda usando la palabra clave "artista". Se arrojaron los resultados y se redirige al perfil del artista de manera correcta.
+**Pasos** | **Buscar obras por tipo de obra**
+Paso 1 | Ingresar al Marketplace con usuario artista.
+Paso 2 | Crear una nueva obra, especificando el tipo de obra como "painting".
+Paso 3 | Dirigirse al botón de búsquedas avanzadas y hacer clic.
+Paso 4 | Seleccionar el botón de búsqueda por tipo de obra.
+Paso 5 | Ingresar el tipo de obra a buscar y hacer clic en search.
+Paso 6 | Se despliegan las obras de arte que tienen el tipo de obra de la búsqueda.
+**Resultado** | Se efectuó la búsqueda usando la palabra clave "painting". Se retornó la obra creada previamente con el tipo de obra painting.
