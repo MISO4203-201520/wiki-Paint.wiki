@@ -80,3 +80,35 @@ Paso 6 | En la parte inferior se mostrará una caja de texto donde el usuario po
 Paso 7 | Presionar el Botón Save Comment
 Paso 8 | Se mostrará el comentario junto con los comentarios que se habían establecido previamente.
 **Resultado** | Se realizó la prueba, realizando varios comentarios en diferentes entradas de Blog, se evidenció que cada comentario se guardaba relacionado al Blog.
+
+## Búsqueda de obras por calificación
+Ciclo | 4
+:-- | :--: 
+**Identificador de la prueba** | C4-R1
+**Nombre** | Búsqueda de obras por calificación
+**Descripción** | El Marketplace debe ofrecer al comprador un servicio de busqueda por la calificación asignada por los comprados a las obras..
+Usuario | a.perez15
+**Pasos** | **Búsqueda de obras por calificación**
+Paso 1 | Ingresar al Marketplace.
+Paso 2 | Ir a la opción de búsqueda avanzada.
+Paso 3 | Seleccionar la opción de búsqueda de obras entre rango de calificación
+Paso 4 | Indicar un rango inferior y uno superior de calificación entre 1 y 5.
+Paso 5 | Hacer click en el botón de buscar.
+Paso 6 | Esperar que el sistema muestre por pantalla las obras entre ese rango de calificación.
+**Resultado** | Se efectuó la búsqueda indicado un rango entre 3 y 5. El sistema mostró por pantalla las obras de arte entre 3 y 5 da califiación incluyendo estos valores.
+
+## Búsqueda de artistas por calificación
+Ciclo | 4
+:-- | :--: 
+**Identificador de la prueba** | C4-R1
+**Nombre** | Búsqueda de artistas por calificación
+**Descripción** | El Marketplace debe ofrecer al comprador un servicio de búsqueda por la calificación asignada por los comprados a los artistas.
+Usuario | a.perez15
+**Pasos** | **Búsqueda de artistas por calificación**
+Paso 1 | Ingresar al Marketplace.
+Paso 2 | Ir a la opción de búsqueda avanzada.
+Paso 3 | Seleccionar la opción de búsqueda de artistas entre rango de calificación
+Paso 4 | Indicar un rango inferior y uno superior de calificación entre 1 y 5.
+Paso 5 | Hacer click en el botón de buscar.
+Paso 6 | Esperar que el sistema muestre por pantalla los artistas entre ese rango de calificación.
+**Resultado** | Se efectuó la búsqueda indicado un rango entre 3 y 5. El sistema mostró por pantalla los artistas que tienen entre 3 y 5 de califiación incluyendo estos valores. Uno puede hacer click en un artista y ver el perfil detallado de cada uno de ellos.
